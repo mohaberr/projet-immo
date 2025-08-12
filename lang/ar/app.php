@@ -228,4 +228,34 @@ return [
     'confirm_delete_property' => 'هل أنت متأكد من رغبتك في حذف هذا العقار؟',
     'no_properties_yet' => 'لم تقم بإضافة أي عقارات بعد.',
     'add_first_property' => 'أضف عقاري الأول',
+
+    // لوحة تحكم المدير
+    'admin_dashboard' => 'لوحة تحكم المدير',
+    'platform_overview' => 'نظرة عامة على المنصة',
+    'users' => 'المستخدمون',
+
+    // صفحة الترحيب
+    'lets_get_started' => 'لنبدأ',
+    'laravel_ecosystem_description' => 'لارافيل لديه نظام بيئي غني بشكل لا يصدق.',
+    'suggest_starting_with' => 'نقترح البدء بالتالي.',
+    'read_the' => 'اقرأ',
+    'documentation' => 'الوثائق',
+    'watch_video_tutorials_at' => 'شاهد الدروس المرئية على',
+    'deploy_now' => 'انشر الآن',
+
+    // إضافات لوحة تحكم المدير
+    'top_brokers' => 'أفضل الوسطاء',
+    'properties' => 'عقارات',
+    'no_active_brokers' => 'لا يوجد وسطاء نشطين',
+    'recent_properties' => 'العقارات الحديثة',
+    'broker' => 'وسيط',
+    'type' => 'النوع',
+    'date' => 'التاريخ',
+    'no_properties' => 'لا توجد عقارات',
+    'no_properties_added' => 'لم يتم إضافة أي عقارات.',
+    'advanced_management' => 'الإدارة المتقدمة',
+    'manage_users' => 'إدارة المستخدمين',
+    'statistics' => 'الإحصائيات',
+    'settings' => 'الإعدادات',
+    'reports' => 'التقارير',
 ];

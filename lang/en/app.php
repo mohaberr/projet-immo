@@ -246,4 +246,34 @@ return [
     'confirm_delete_property' => 'Are you sure you want to delete this property?',
     'no_properties_yet' => 'You haven\'t added any properties yet.',
     'add_first_property' => 'Add my first property',
+
+    // Admin dashboard
+    'admin_dashboard' => 'Administrator Dashboard',
+    'platform_overview' => 'Platform overview',
+    'users' => 'Users',
+
+    // Welcome page
+    'lets_get_started' => 'Let\'s get started',
+    'laravel_ecosystem_description' => 'Laravel has an incredibly rich ecosystem.',
+    'suggest_starting_with' => 'We suggest starting with the following.',
+    'read_the' => 'Read the',
+    'documentation' => 'Documentation',
+    'watch_video_tutorials_at' => 'Watch video tutorials at',
+    'deploy_now' => 'Deploy now',
+
+    // Admin dashboard additional
+    'top_brokers' => 'Top Brokers',
+    'properties' => 'properties',
+    'no_active_brokers' => 'No active brokers',
+    'recent_properties' => 'Recent Properties',
+    'broker' => 'Broker',
+    'type' => 'Type',
+    'date' => 'Date',
+    'no_properties' => 'No properties',
+    'no_properties_added' => 'No properties have been added.',
+    'advanced_management' => 'Advanced Management',
+    'manage_users' => 'Manage Users',
+    'statistics' => 'Statistics',
+    'settings' => 'Settings',
+    'reports' => 'Reports',
 ];

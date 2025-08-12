@@ -215,4 +215,34 @@ return [
     'confirm_delete_property' => '¿Está seguro de que desea eliminar esta propiedad?',
     'no_properties_yet' => 'Aún no ha agregado ninguna propiedad.',
     'add_first_property' => 'Agregar mi primera propiedad',
+
+    // Panel de administrador
+    'admin_dashboard' => 'Panel de Administrador',
+    'platform_overview' => 'Visión general de la plataforma',
+    'users' => 'Usuarios',
+
+    // Página de bienvenida
+    'lets_get_started' => 'Empecemos',
+    'laravel_ecosystem_description' => 'Laravel tiene un ecosistema increíblemente rico.',
+    'suggest_starting_with' => 'Sugerimos empezar con lo siguiente.',
+    'read_the' => 'Lee la',
+    'documentation' => 'Documentación',
+    'watch_video_tutorials_at' => 'Mira los tutoriales en video en',
+    'deploy_now' => 'Desplegar ahora',
+
+    // Panel de administrador adicionales
+    'top_brokers' => 'Mejores Corredores',
+    'properties' => 'propiedades',
+    'no_active_brokers' => 'No hay corredores activos',
+    'recent_properties' => 'Propiedades Recientes',
+    'broker' => 'Corredor',
+    'type' => 'Tipo',
+    'date' => 'Fecha',
+    'no_properties' => 'Sin propiedades',
+    'no_properties_added' => 'No se han añadido propiedades.',
+    'advanced_management' => 'Gestión Avanzada',
+    'manage_users' => 'Gestionar Usuarios',
+    'statistics' => 'Estadísticas',
+    'settings' => 'Configuración',
+    'reports' => 'Informes',
 ];

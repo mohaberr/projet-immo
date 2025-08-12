@@ -63,7 +63,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Courtiers</h5>
+                            <h5 class="card-title">{{ __('app.brokers') }}</h5>
                             <h2 class="mb-0">{{ $stats['total_courtiers'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -79,7 +79,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Clients</h5>
+                            <h5 class="card-title">{{ __('app.clients') }}</h5>
                             <h2 class="mb-0">{{ $stats['total_clients'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -98,7 +98,7 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-trophy me-2"></i>
-                        Top Courtiers
+                        {{ __('app.top_brokers') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -110,12 +110,12 @@
                                     <small class="text-muted">{{ $courtier->email }}</small>
                                 </div>
                                 <span class="badge bg-primary">
-                                    {{ $courtier->properties_count }} propriétés
+                                    {{ $courtier->properties_count }} {{ __('app.properties') }}
                                 </span>
                             </div>
                         @endforeach
                     @else
-                        <p class="text-muted text-center">Aucun courtier actif</p>
+                        <p class="text-muted text-center">{{ __('app.no_active_brokers') }}</p>
                     @endif
                 </div>
             </div>
@@ -127,10 +127,10 @@
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="mb-0">
                         <i class="fas fa-building me-2"></i>
-                        Propriétés Récentes
+                        {{ __('app.recent_properties') }}
                     </h5>
                     <a href="{{ route('properties.index') }}" class="btn btn-outline-primary btn-sm">
-                        Voir toutes
+                        {{ __('app.view_all') }}
                     </a>
                 </div>
                 <div class="card-body">
@@ -139,13 +139,13 @@
                             <table class="table table-hover">
                                 <thead class="table-light">
                                     <tr>
-                                        <th>Propriété</th>
-                                        <th>Courtier</th>
-                                        <th>Type</th>
-                                        <th>Prix</th>
-                                        <th>Statut</th>
-                                        <th>Date</th>
-                                        <th>Actions</th>
+                                        <th>{{ __('app.property') }}</th>
+                                        <th>{{ __('app.broker') }}</th>
+                                        <th>{{ __('app.type') }}</th>
+                                        <th>{{ __('app.price') }}</th>
+                                        <th>{{ __('app.status') }}</th>
+                                        <th>{{ __('app.date') }}</th>
+                                        <th>{{ __('app.actions') }}</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -212,8 +212,8 @@
                     @else
                         <div class="text-center py-4">
                             <i class="fas fa-home fa-3x text-muted mb-3"></i>
-                            <h5>Aucune propriété</h5>
-                            <p class="text-muted">Aucune propriété n'a été ajoutée.</p>
+                            <h5>{{ __('app.no_properties') }}</h5>
+                            <p class="text-muted">{{ __('app.no_properties_added') }}</p>
                         </div>
                     @endif
                 </div>
@@ -228,7 +228,7 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-cogs me-2"></i>
-                        Gestion Avancée
+                        {{ __('app.advanced_management') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -236,25 +236,25 @@
                         <div class="col-md-3 text-center mb-3">
                             <a href="#" class="btn btn-outline-primary btn-lg w-100">
                                 <i class="fas fa-users fa-2x d-block mb-2"></i>
-                                Gérer les Utilisateurs
+                                {{ __('app.manage_users') }}
                             </a>
                         </div>
                         <div class="col-md-3 text-center mb-3">
                             <a href="#" class="btn btn-outline-success btn-lg w-100">
                                 <i class="fas fa-chart-bar fa-2x d-block mb-2"></i>
-                                Statistiques
+                                {{ __('app.statistics') }}
                             </a>
                         </div>
                         <div class="col-md-3 text-center mb-3">
                             <a href="#" class="btn btn-outline-warning btn-lg w-100">
                                 <i class="fas fa-cog fa-2x d-block mb-2"></i>
-                                Paramètres
+                                {{ __('app.settings') }}
                             </a>
                         </div>
                         <div class="col-md-3 text-center mb-3">
                             <a href="#" class="btn btn-outline-info btn-lg w-100">
                                 <i class="fas fa-file-alt fa-2x d-block mb-2"></i>
-                                Rapports
+                                {{ __('app.reports') }}
                             </a>
                         </div>
                     </div>

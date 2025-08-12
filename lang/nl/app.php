@@ -4,7 +4,20 @@ return [
     // Home page
     'site_title' => 'ImmoPlus - Vind uw droomhuis',
     'find_dream_home' => 'Vind Uw Droomhuis',
-    'properties_available' => 'Meer dan :count eigenschappen beschikbaar met onze gecertificeerde makelaars',
+    'properties_available' => 'Meer dan :count eigenschappen beschikbaar met onze deskundige team',
+    'admin_dashboard' => 'Beheerder Dashboard',
+    'platform_overview' => 'Platform overzicht',
+    'users' => 'Gebruikers',
+
+    // Welkomstpagina
+    'lets_get_started' => 'Laten we beginnen',
+    'laravel_ecosystem_description' => 'Laravel heeft een ongelooflijk rijk ecosysteem.',
+    'suggest_starting_with' => 'We raden aan om te beginnen met het volgende.',
+    'read_the' => 'Lees de',
+    'documentation' => 'Documentatie',
+    'watch_video_tutorials_at' => 'Bekijk video tutorials op',
+    'deploy_now' => 'Nu implementeren',
+    'certified_realtors' => 'Gecertificeerde makelaars',
     'property_type' => 'Eigenschap type',
     'transaction' => 'Transactie',
     'modern_house' => 'Modern huis',
@@ -215,4 +228,34 @@ return [
     'confirm_delete_property' => 'Weet u zeker dat u dit eigendom wilt verwijderen?',
     'no_properties_yet' => 'U heeft nog geen eigendommen toegevoegd.',
     'add_first_property' => 'Mijn eerste eigendom toevoegen',
+
+    // Beheerders dashboard
+    'admin_dashboard' => 'Beheerders Dashboard',
+    'platform_overview' => 'Platform overzicht',
+    'users' => 'Gebruikers',
+
+    // Welkomstpagina
+    'lets_get_started' => 'Laten we beginnen',
+    'laravel_ecosystem_description' => 'Laravel heeft een ongelooflijk rijk ecosysteem.',
+    'suggest_starting_with' => 'We raden aan om te beginnen met het volgende.',
+    'read_the' => 'Lees de',
+    'documentation' => 'Documentatie',
+    'watch_video_tutorials_at' => 'Bekijk video tutorials op',
+    'deploy_now' => 'Nu implementeren',
+
+    // Beheerder dashboard aanvullend
+    'top_brokers' => 'Top Makelaars',
+    'properties' => 'eigenschappen',
+    'no_active_brokers' => 'Geen actieve makelaars',
+    'recent_properties' => 'Recente Eigenschappen',
+    'broker' => 'Makelaar',
+    'type' => 'Type',
+    'date' => 'Datum',
+    'no_properties' => 'Geen eigenschappen',
+    'no_properties_added' => 'Er zijn geen eigenschappen toegevoegd.',
+    'advanced_management' => 'Geavanceerd Beheer',
+    'manage_users' => 'Gebruikers Beheren',
+    'statistics' => 'Statistieken',
+    'settings' => 'Instellingen',
+    'reports' => 'Rapporten',
 ];

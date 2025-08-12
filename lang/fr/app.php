@@ -135,6 +135,11 @@ return [
     'no_properties_yet' => 'Vous n\'avez pas encore ajouté de propriétés.',
     'add_first_property' => 'Ajouter ma première propriété',
 
+    // Dashboard admin
+    'admin_dashboard' => 'Tableau de bord Administrateur',
+    'platform_overview' => 'Vue d\'ensemble de la plateforme',
+    'users' => 'Utilisateurs',
+
     // Types d'utilisateurs
     'client_space' => 'Espace Client',
     'courtier_space' => 'Espace Courtier',
@@ -227,4 +232,29 @@ return [
     'next' => 'Suivant',
     'page' => 'Page',
     'of' => 'sur',
+
+    // Welcome page
+    'lets_get_started' => 'Commençons',
+    'laravel_ecosystem_description' => 'Laravel dispose d\'un écosystème incroyablement riche.',
+    'suggest_starting_with' => 'Nous vous suggérons de commencer par ce qui suit.',
+    'read_the' => 'Lire la',
+    'documentation' => 'Documentation',
+    'watch_video_tutorials_at' => 'Regarder les tutoriels vidéo sur',
+    'deploy_now' => 'Déployer maintenant',
+
+    // Admin dashboard additional
+    'top_brokers' => 'Top Courtiers',
+    'properties' => 'propriétés',
+    'no_active_brokers' => 'Aucun courtier actif',
+    'recent_properties' => 'Propriétés Récentes',
+    'broker' => 'Courtier',
+    'type' => 'Type',
+    'date' => 'Date',
+    'no_properties' => 'Aucune propriété',
+    'no_properties_added' => 'Aucune propriété n\'a été ajoutée.',
+    'advanced_management' => 'Gestion Avancée',
+    'manage_users' => 'Gérer les Utilisateurs',
+    'statistics' => 'Statistiques',
+    'settings' => 'Paramètres',
+    'reports' => 'Rapports',
 ];

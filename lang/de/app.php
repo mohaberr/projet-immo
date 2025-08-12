@@ -215,4 +215,34 @@ return [
     'confirm_delete_property' => 'Sind Sie sicher, dass Sie diese Immobilie löschen möchten?',
     'no_properties_yet' => 'Sie haben noch keine Immobilien hinzugefügt.',
     'add_first_property' => 'Meine erste Immobilie hinzufügen',
+
+    // Admin-Dashboard
+    'admin_dashboard' => 'Administrator-Dashboard',
+    'platform_overview' => 'Plattform-Übersicht',
+    'users' => 'Benutzer',
+
+    // Willkommensseite
+    'lets_get_started' => 'Lassen Sie uns anfangen',
+    'laravel_ecosystem_description' => 'Laravel hat ein unglaublich reiches Ökosystem.',
+    'suggest_starting_with' => 'Wir empfehlen, mit dem Folgenden zu beginnen.',
+    'read_the' => 'Lesen Sie die',
+    'documentation' => 'Dokumentation',
+    'watch_video_tutorials_at' => 'Sehen Sie sich Video-Tutorials an auf',
+    'deploy_now' => 'Jetzt bereitstellen',
+
+    // Admin-Dashboard zusätzlich
+    'top_brokers' => 'Top Makler',
+    'properties' => 'Immobilien',
+    'no_active_brokers' => 'Keine aktiven Makler',
+    'recent_properties' => 'Kürzlich hinzugefügte Immobilien',
+    'broker' => 'Makler',
+    'type' => 'Typ',
+    'date' => 'Datum',
+    'no_properties' => 'Keine Immobilien',
+    'no_properties_added' => 'Es wurden keine Immobilien hinzugefügt.',
+    'advanced_management' => 'Erweiterte Verwaltung',
+    'manage_users' => 'Benutzer verwalten',
+    'statistics' => 'Statistiken',
+    'settings' => 'Einstellungen',
+    'reports' => 'Berichte',
 ];
