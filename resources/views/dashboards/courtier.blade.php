@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Tableau de bord Courtier - ImmoPlus')
+@section('title', __('app.courtier_dashboard') . ' - ImmoPlus')
 
 @section('content')
 <div class="container">
@@ -11,13 +11,13 @@
                 <div>
                     <h1 class="h3 mb-0">
                         <i class="fas fa-tachometer-alt me-2"></i>
-                        Tableau de bord Courtier
+                        {{ __('app.courtier_dashboard') }}
                     </h1>
-                    <p class="text-muted">Bienvenue {{ auth()->user()->name }}</p>
+                    <p class="text-muted">{{ __('app.welcome') }} {{ auth()->user()->name }}</p>
                 </div>
                 <div>
                     <a href="{{ route('properties.create') }}" class="btn btn-primary">
-                        <i class="fas fa-plus me-2"></i>Ajouter une propriété
+                        <i class="fas fa-plus me-2"></i>{{ __('app.add_property') }}
                     </a>
                 </div>
             </div>
@@ -31,7 +31,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Total</h5>
+                            <h5 class="card-title">{{ __('app.total') }}</h5>
                             <h2 class="mb-0">{{ $stats['total_properties'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -47,7 +47,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Vendues</h5>
+                            <h5 class="card-title">{{ __('app.sold') }}</h5>
                             <h2 class="mb-0">{{ $stats['sold_properties'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -63,7 +63,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Louées</h5>
+                            <h5 class="card-title">{{ __('app.rented') }}</h5>
                             <h2 class="mb-0">{{ $stats['rented_properties'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -79,7 +79,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Disponibles</h5>
+                            <h5 class="card-title">{{ __('app.available') }}</h5>
                             <h2 class="mb-0">{{ $stats['available_properties'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -98,10 +98,10 @@
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="mb-0">
                         <i class="fas fa-building me-2"></i>
-                        Mes Propriétés Récentes
+                        {{ __('app.my_recent_properties') }}
                     </h5>
                     <a href="{{ route('properties.index') }}?user={{ auth()->id() }}" class="btn btn-outline-primary btn-sm">
-                        Voir toutes
+                        {{ __('app.view_all') }}
                     </a>
                 </div>
                 <div class="card-body">
@@ -110,14 +110,14 @@
                             <table class="table table-hover">
                                 <thead>
                                     <tr>
-                                        <th>Propriété</th>
-                                        <th>Type</th>
-                                        <th>Transaction</th>
-                                        <th>Prix</th>
-                                        <th>Statut</th>
-                                        <th>Vues</th>
-                                        <th>Date</th>
-                                        <th>Actions</th>
+                                        <th>{{ __('app.property') }}</th>
+                                        <th>{{ __('app.type') }}</th>
+                                        <th>{{ __('app.transaction') }}</th>
+                                        <th>{{ __('app.price') }}</th>
+                                        <th>{{ __('app.status') }}</th>
+                                        <th>{{ __('app.views') }}</th>
+                                        <th>{{ __('app.date') }}</th>
+                                        <th>{{ __('app.actions') }}</th>
                                     </tr>
                                 </thead>
                                 <tbody>
@@ -177,7 +177,7 @@
                                                     <form method="POST" 
                                                           action="{{ route('properties.destroy', $property) }}" 
                                                           class="d-inline"
-                                                          onsubmit="return confirm('Êtes-vous sûr de vouloir supprimer cette propriété ?')">
+                                                          onsubmit="return confirm('{{ __('app.confirm_delete_property') }}')">
                                                         @csrf
                                                         @method('DELETE')
                                                         <button type="submit" class="btn btn-outline-danger btn-sm">
@@ -194,10 +194,10 @@
                     @else
                         <div class="text-center py-4">
                             <i class="fas fa-home fa-3x text-muted mb-3"></i>
-                            <h5>Aucune propriété</h5>
-                            <p class="text-muted">Vous n'avez pas encore ajouté de propriétés.</p>
+                            <h5>{{ __('app.no_properties') }}</h5>
+                            <p class="text-muted">{{ __('app.no_properties_yet') }}</p>
                             <a href="{{ route('properties.create') }}" class="btn btn-primary">
-                                <i class="fas fa-plus me-2"></i>Ajouter ma première propriété
+                                <i class="fas fa-plus me-2"></i>{{ __('app.add_first_property') }}
                             </a>
                         </div>
                     @endif

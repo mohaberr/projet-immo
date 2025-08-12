@@ -1,5 +1,6 @@
 @extends('layouts.app')
 
+@section('title', __('app.admin_dashboard') . ' - ImmoPlus')
 
 @section('content')
 <div class="container">
@@ -10,13 +11,13 @@
                 <div>
                     <h1 class="h3 mb-0">
                         <i class="fas fa-shield-alt me-2"></i>
-                        Tableau de bord Administrateur
+                        {{ __('app.admin_dashboard') }}
                     </h1>
-                    <p class="text-muted">Vue d'ensemble de la plateforme</p>
+                    <p class="text-muted">{{ __('app.platform_overview') }}</p>
                 </div>
                 <div>
                     <a href="{{ route('properties.create') }}" class="btn btn-primary">
-                        <i class="fas fa-plus me-2"></i>Ajouter une propriété
+                        <i class="fas fa-plus me-2"></i>{{ __('app.add_property') }}
                     </a>
                 </div>
             </div>
@@ -30,7 +31,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Propriétés</h5>
+                            <h5 class="card-title">{{ __('app.properties') }}</h5>
                             <h2 class="mb-0">{{ $stats['total_properties'] }}</h2>
                         </div>
                         <div class="align-self-center">
@@ -46,7 +47,7 @@
                 <div class="card-body">
                     <div class="d-flex justify-content-between">
                         <div>
-                            <h5 class="card-title">Utilisateurs</h5>
+                            <h5 class="card-title">{{ __('app.users') }}</h5>
                             <h2 class="mb-0">{{ $stats['total_users'] }}</h2>
                         </div>
                         <div class="align-self-center">

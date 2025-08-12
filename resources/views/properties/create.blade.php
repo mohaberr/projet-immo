@@ -31,7 +31,7 @@
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-12">
-                                <label class="form-label">Titre de l'annonce <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.listing_title') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="title" class="form-control @error('title') is-invalid @enderror" 
                                        value="{{ old('title') }}" required>
                                 @error('title')
@@ -40,13 +40,13 @@
                             </div>
                             
                             <div class="col-md-6">
-                                <label class="form-label">Type de bien <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.property_type') }} <span class="text-danger">*</span></label>
                                 <select name="type" class="form-select @error('type') is-invalid @enderror" required>
-                                    <option value="">Sélectionnez un type</option>
-                                    <option value="appartement" {{ old('type') === 'appartement' ? 'selected' : '' }}>Appartement</option>
-                                    <option value="maison" {{ old('type') === 'maison' ? 'selected' : '' }}>Maison</option>
-                                    <option value="terrain" {{ old('type') === 'terrain' ? 'selected' : '' }}>Terrain</option>
-                                    <option value="commercial" {{ old('type') === 'commercial' ? 'selected' : '' }}>Commercial</option>
+                                    <option value="">{{ __('app.select_type') }}</option>
+                                    <option value="appartement" {{ old('type') === 'appartement' ? 'selected' : '' }}>{{ __('app.apartment') }}</option>
+                                    <option value="maison" {{ old('type') === 'maison' ? 'selected' : '' }}>{{ __('app.house') }}</option>
+                                    <option value="terrain" {{ old('type') === 'terrain' ? 'selected' : '' }}>{{ __('app.land') }}</option>
+                                    <option value="commercial" {{ old('type') === 'commercial' ? 'selected' : '' }}>{{ __('app.commercial') }}</option>
                                 </select>
                                 @error('type')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -54,11 +54,11 @@
                             </div>
                             
                             <div class="col-md-6">
-                                <label class="form-label">Type de transaction <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.transaction_type') }} <span class="text-danger">*</span></label>
                                 <select name="transaction_type" class="form-select @error('transaction_type') is-invalid @enderror" required>
-                                    <option value="">Sélectionnez le type</option>
-                                    <option value="vente" {{ old('transaction_type') === 'vente' ? 'selected' : '' }}>Vente</option>
-                                    <option value="location" {{ old('transaction_type') === 'location' ? 'selected' : '' }}>Location</option>
+                                    <option value="">{{ __('app.select_transaction_type') }}</option>
+                                    <option value="vente" {{ old('transaction_type') === 'vente' ? 'selected' : '' }}>{{ __('app.sale') }}</option>
+                                    <option value="location" {{ old('transaction_type') === 'location' ? 'selected' : '' }}>{{ __('app.rental') }}</option>
                                 </select>
                                 @error('transaction_type')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -66,7 +66,7 @@
                             </div>
                             
                             <div class="col-12">
-                                <label class="form-label">Prix <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.price') }} <span class="text-danger">*</span></label>
                                 <div class="input-group">
                                     <input type="number" name="price" class="form-control @error('price') is-invalid @enderror" 
                                            value="{{ old('price') }}" required min="0" step="0.01">
@@ -78,7 +78,7 @@
                             </div>
                             
                             <div class="col-12">
-                                <label class="form-label">Description</label>
+                                <label class="form-label">{{ __('app.description') }}</label>
                                 <textarea name="description" class="form-control @error('description') is-invalid @enderror" 
                                           rows="4">{{ old('description') }}</textarea>
                                 @error('description')
@@ -94,13 +94,13 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-map-marker-alt me-2"></i>
-                            Localisation
+                            {{ __('app.location') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-12">
-                                <label class="form-label">Adresse <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.address') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="address" class="form-control @error('address') is-invalid @enderror" 
                                        value="{{ old('address') }}" required>
                                 @error('address')
@@ -109,7 +109,7 @@
                             </div>
                             
                             <div class="col-md-8">
-                                <label class="form-label">Ville <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.city') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="city" class="form-control @error('city') is-invalid @enderror" 
                                        value="{{ old('city') }}" required>
                                 @error('city')
@@ -118,7 +118,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Code postal <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.postal_code') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="postal_code" class="form-control @error('postal_code') is-invalid @enderror" 
                                        value="{{ old('postal_code') }}" required>
                                 @error('postal_code')
@@ -134,13 +134,13 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-ruler-combined me-2"></i>
-                            Caractéristiques
+                            {{ __('app.characteristics') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <label class="form-label">Surface (m²)</label>
+                                <label class="form-label">{{ __('app.surface_area') }} (m²)</label>
                                 <input type="number" name="surface_area" class="form-control @error('surface_area') is-invalid @enderror" 
                                        value="{{ old('surface_area') }}" min="0">
                                 @error('surface_area')
@@ -149,7 +149,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Nombre de chambres</label>
+                                <label class="form-label">{{ __('app.number_of_bedrooms') }}</label>
                                 <input type="number" name="bedrooms" class="form-control @error('bedrooms') is-invalid @enderror" 
                                        value="{{ old('bedrooms') }}" min="0">
                                 @error('bedrooms')
@@ -158,7 +158,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Nombre de salles de bain</label>
+                                <label class="form-label">{{ __('app.number_of_bathrooms') }}</label>
                                 <input type="number" name="bathrooms" class="form-control @error('bathrooms') is-invalid @enderror" 
                                        value="{{ old('bathrooms') }}" min="0">
                                 @error('bathrooms')
@@ -167,7 +167,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Année de construction</label>
+                                <label class="form-label">{{ __('app.year_built') }}</label>
                                 <input type="number" name="year_built" class="form-control @error('year_built') is-invalid @enderror" 
                                        value="{{ old('year_built') }}" min="1800" max="{{ date('Y') }}">
                                 @error('year_built')
@@ -180,7 +180,7 @@
                                     <input type="checkbox" name="garage" value="1" class="form-check-input" 
                                            {{ old('garage') ? 'checked' : '' }}>
                                     <label class="form-check-label">
-                                        <i class="fas fa-car me-2"></i>Garage
+                                        <i class="fas fa-car me-2"></i>{{ __('app.garage') }}
                                     </label>
                                 </div>
                             </div>
@@ -190,7 +190,7 @@
                                     <input type="checkbox" name="garden" value="1" class="form-check-input" 
                                            {{ old('garden') ? 'checked' : '' }}>
                                     <label class="form-check-label">
-                                        <i class="fas fa-tree me-2"></i>Jardin
+                                        <i class="fas fa-tree me-2"></i>{{ __('app.garden') }}
                                     </label>
                                 </div>
                             </div>
@@ -203,15 +203,15 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-images me-2"></i>
-                            Images
+                            {{ __('app.images') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="mb-3">
-                            <label class="form-label">Sélectionner des images</label>
+                            <label class="form-label">{{ __('app.select_images') }}</label>
                             <input type="file" name="images[]" class="form-control @error('images') is-invalid @enderror" 
                                    multiple accept="image/*">
-                            <div class="form-text">Vous pouvez sélectionner plusieurs images. Formats acceptés : JPG, PNG, GIF</div>
+                            <div class="form-text">{{ __('app.multiple_images_help') }}</div>
                             @error('images')
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
@@ -226,14 +226,14 @@
                     <div class="card-body">
                         <div class="d-flex justify-content-between">
                             <a href="{{ route('dashboard.courtier') }}" class="btn btn-outline-secondary">
-                                <i class="fas fa-arrow-left me-2"></i>Retour
+                                <i class="fas fa-arrow-left me-2"></i>{{ __('app.back') }}
                             </a>
                             <div>
                                 <button type="submit" name="status" value="draft" class="btn btn-outline-primary me-2">
-                                    <i class="fas fa-save me-2"></i>Sauvegarder en brouillon
+                                    <i class="fas fa-save me-2"></i>{{ __('app.save_as_draft') }}
                                 </button>
                                 <button type="submit" name="status" value="disponible" class="btn btn-primary">
-                                    <i class="fas fa-check me-2"></i>Publier
+                                    <i class="fas fa-check me-2"></i>{{ __('app.publish') }}
                                 </button>
                             </div>
                         </div>
@@ -248,28 +248,28 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-lightbulb me-2"></i>
-                        Conseils
+                        {{ __('app.tips') }}
                     </h5>
                 </div>
                 <div class="card-body">
                     <div class="mb-3">
-                        <h6>Titre accrocheur</h6>
-                        <p class="small text-muted">Rédigez un titre descriptif qui attire l'attention.</p>
+                        <h6>{{ __('app.catchy_title') }}</h6>
+                        <p class="small text-muted">{{ __('app.catchy_title_help') }}</p>
                     </div>
                     
                     <div class="mb-3">
-                        <h6>Description détaillée</h6>
-                        <p class="small text-muted">Décrivez les points forts du bien, l'environnement, les commodités...</p>
+                        <h6>{{ __('app.detailed_description') }}</h6>
+                        <p class="small text-muted">{{ __('app.detailed_description_help') }}</p>
                     </div>
                     
                     <div class="mb-3">
-                        <h6>Photos de qualité</h6>
-                        <p class="small text-muted">Ajoutez plusieurs photos sous différents angles pour donner envie de visiter.</p>
+                        <h6>{{ __('app.quality_photos') }}</h6>
+                        <p class="small text-muted">{{ __('app.quality_photos_help') }}</p>
                     </div>
                     
                     <div class="mb-0">
-                        <h6>Prix attractif</h6>
-                        <p class="small text-muted">Fixez un prix en cohérence avec le marché local.</p>
+                        <h6>{{ __('app.attractive_price') }}</h6>
+                        <p class="small text-muted">{{ __('app.attractive_price_help') }}</p>
                     </div>
                 </div>
             </div>
@@ -278,11 +278,11 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-phone me-2"></i>
-                        Besoin d'aide ?
+                        {{ __('app.need_help') }}
                     </h5>
                 </div>
                 <div class="card-body text-center">
-                    <p class="mb-2">Contactez notre équipe support</p>
+                    <p class="mb-2">{{ __('app.contact_support_team') }}</p>
                     <a href="tel:+33123456789" class="btn btn-outline-primary btn-sm">
                         <i class="fas fa-phone me-2"></i>01 23 45 67 89
                     </a>
