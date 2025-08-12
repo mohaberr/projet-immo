@@ -23,7 +23,7 @@
             <!-- Badge vedette -->
             @if($property->is_featured)
                 <span class="badge bg-warning position-absolute top-0 end-0 m-2">
-                    <i class="fas fa-star"></i> Vedette
+                    <i class="fas fa-star"></i> {{ __('app.featured') }}
                 </span>
             @endif
         </div>
@@ -72,9 +72,9 @@
             <!-- Courtier -->
             <p class="text-muted small mb-3">
                 <i class="fas fa-user-tie me-1"></i>
-                Par {{ $property->user->name }}
+                {{ __('app.by') }} {{ $property->user->name }}
                 @if($property->user->isCourtier())
-                    <span class="badge bg-light text-dark">Courtier</span>
+                    <span class="badge bg-light text-dark">{{ __('app.broker') }}</span>
                 @endif
             </p>
             
@@ -82,7 +82,7 @@
             <div class="mt-auto">
                 <a href="{{ route('properties.show', $property) }}" 
                    class="btn btn-primary w-100">
-                    <i class="fas fa-eye me-2"></i>Voir les détails
+                    <i class="fas fa-eye me-2"></i>{{ __('app.view_details') }}
                 </a>
             </div>
         </div>

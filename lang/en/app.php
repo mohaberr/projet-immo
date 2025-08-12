@@ -276,4 +276,14 @@ return [
     'statistics' => 'Statistics',
     'settings' => 'Settings',
     'reports' => 'Reports',
+
+    // Register and auth additional
+    'full_name' => 'Full name',
+    'email_address' => 'Email address',
+    'phone' => 'Phone',
+
+    // Property card and misc
+    'featured' => 'Featured',
+    'by' => 'By',
+    'view_details' => 'View details',
 ];

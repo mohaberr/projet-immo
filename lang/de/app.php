@@ -245,4 +245,14 @@ return [
     'statistics' => 'Statistiken',
     'settings' => 'Einstellungen',
     'reports' => 'Berichte',
+
+    // Registrierung und Authentifizierung zusätzlich
+    'full_name' => 'Vollständiger Name',
+    'email_address' => 'E-Mail-Adresse',
+    'phone' => 'Telefon',
+
+    // Immobilienkarte und Diverses
+    'featured' => 'Hervorgehoben',
+    'by' => 'Von',
+    'view_details' => 'Details anzeigen',
 ];

@@ -257,4 +257,14 @@ return [
     'statistics' => 'Statistiques',
     'settings' => 'Paramètres',
     'reports' => 'Rapports',
+
+    // Register and auth additional
+    'full_name' => 'Nom complet',
+    'email_address' => 'Adresse email',
+    'phone' => 'Téléphone',
+
+    // Property card and misc
+    'featured' => 'Vedette',
+    'by' => 'Par',
+    'view_details' => 'Voir les détails',
 ];

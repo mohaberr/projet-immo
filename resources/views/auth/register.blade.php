@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Inscription - ImmoPlus')
+@section('title', __('app.register') . ' - ImmoPlus')
 
 @section('content')
 <div class="container">
@@ -10,7 +10,7 @@
                 <div class="card-header bg-primary text-white text-center">
                     <h4 class="mb-0">
                         <i class="fas fa-user-plus me-2"></i>
-                        Inscription
+                        {{ __('app.register') }}
                         @if($role)
                             - {{ ucfirst($role) }}
                         @endif
@@ -32,7 +32,7 @@
                         
                         <!-- Nom -->
                         <div class="mb-3">
-                            <label for="name" class="form-label">Nom complet</label>
+                            <label for="name" class="form-label">{{ __('app.full_name') }}</label>
                             <input type="text" 
                                    class="form-control @error('name') is-invalid @enderror" 
                                    id="name" 
@@ -47,7 +47,7 @@
 
                         <!-- Email -->
                         <div class="mb-3">
-                            <label for="email" class="form-label">Adresse email</label>
+                            <label for="email" class="form-label">{{ __('app.email_address') }}</label>
                             <input type="email" 
                                    class="form-control @error('email') is-invalid @enderror" 
                                    id="email" 
@@ -61,7 +61,7 @@
 
                         <!-- Téléphone -->
                         <div class="mb-3">
-                            <label for="phone" class="form-label">Téléphone</label>
+                            <label for="phone" class="form-label">{{ __('app.phone') }}</label>
                             <input type="tel" 
                                    class="form-control @error('phone') is-invalid @enderror" 
                                    id="phone" 

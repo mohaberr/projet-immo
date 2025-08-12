@@ -258,4 +258,14 @@ return [
     'statistics' => 'Statistieken',
     'settings' => 'Instellingen',
     'reports' => 'Rapporten',
+
+    // Registratie en authenticatie aanvullend
+    'full_name' => 'Volledige naam',
+    'email_address' => 'E-mailadres',
+    'phone' => 'Telefoon',
+
+    // Eigenschap kaart en diversen
+    'featured' => 'Uitgelicht',
+    'by' => 'Door',
+    'view_details' => 'Details bekijken',
 ];

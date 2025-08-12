@@ -32,7 +32,7 @@
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-12">
-                                <label class="form-label">Titre de l'annonce <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.listing_title') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="title" class="form-control @error('title') is-invalid @enderror" 
                                        value="{{ old('title', $property->title) }}" required>
                                 @error('title')
@@ -41,13 +41,13 @@
                             </div>
                             
                             <div class="col-md-6">
-                                <label class="form-label">Type de bien <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.property_type') }} <span class="text-danger">*</span></label>
                                 <select name="type" class="form-select @error('type') is-invalid @enderror" required>
-                                    <option value="">Sélectionnez un type</option>
-                                    <option value="appartement" {{ old('type', $property->type) === 'appartement' ? 'selected' : '' }}>Appartement</option>
-                                    <option value="maison" {{ old('type', $property->type) === 'maison' ? 'selected' : '' }}>Maison</option>
-                                    <option value="terrain" {{ old('type', $property->type) === 'terrain' ? 'selected' : '' }}>Terrain</option>
-                                    <option value="commercial" {{ old('type', $property->type) === 'commercial' ? 'selected' : '' }}>Commercial</option>
+                                    <option value="">{{ __('app.select_type') }}</option>
+                                    <option value="appartement" {{ old('type', $property->type) === 'appartement' ? 'selected' : '' }}>{{ __('app.apartment') }}</option>
+                                    <option value="maison" {{ old('type', $property->type) === 'maison' ? 'selected' : '' }}>{{ __('app.house') }}</option>
+                                    <option value="terrain" {{ old('type', $property->type) === 'terrain' ? 'selected' : '' }}>{{ __('app.land') }}</option>
+                                    <option value="commercial" {{ old('type', $property->type) === 'commercial' ? 'selected' : '' }}>{{ __('app.commercial') }}</option>
                                 </select>
                                 @error('type')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -55,11 +55,11 @@
                             </div>
                             
                             <div class="col-md-6">
-                                <label class="form-label">Type de transaction <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.transaction_type') }} <span class="text-danger">*</span></label>
                                 <select name="transaction_type" class="form-select @error('transaction_type') is-invalid @enderror" required>
-                                    <option value="">Sélectionnez le type</option>
-                                    <option value="vente" {{ old('transaction_type', $property->transaction_type) === 'vente' ? 'selected' : '' }}>Vente</option>
-                                    <option value="location" {{ old('transaction_type', $property->transaction_type) === 'location' ? 'selected' : '' }}>Location</option>
+                                    <option value="">{{ __('app.select_type') }}</option>
+                                    <option value="vente" {{ old('transaction_type', $property->transaction_type) === 'vente' ? 'selected' : '' }}>{{ __('app.sale') }}</option>
+                                    <option value="location" {{ old('transaction_type', $property->transaction_type) === 'location' ? 'selected' : '' }}>{{ __('app.rental') }}</option>
                                 </select>
                                 @error('transaction_type')
                                     <div class="invalid-feedback">{{ $message }}</div>

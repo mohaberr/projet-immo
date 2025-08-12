@@ -245,4 +245,14 @@ return [
     'statistics' => 'Estadísticas',
     'settings' => 'Configuración',
     'reports' => 'Informes',
+
+    // Registro y autenticación adicionales
+    'full_name' => 'Nombre completo',
+    'email_address' => 'Dirección de correo electrónico',
+    'phone' => 'Teléfono',
+
+    // Tarjeta de propiedades y varios
+    'featured' => 'Destacado',
+    'by' => 'Por',
+    'view_details' => 'Ver detalles',
 ];
