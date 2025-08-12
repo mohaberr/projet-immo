@@ -7,8 +7,8 @@
     <!-- Breadcrumb -->
     <nav aria-label="breadcrumb" class="mb-4">
         <ol class="breadcrumb">
-            <li class="breadcrumb-item"><a href="{{ route('home') }}">Accueil</a></li>
-            <li class="breadcrumb-item"><a href="{{ route('properties.index') }}">Propriétés</a></li>
+            <li class="breadcrumb-item"><a href="{{ route('home') }}">{{ __('app.home') }}</a></li>
+            <li class="breadcrumb-item"><a href="{{ route('properties.index') }}">{{ __('app.properties') }}</a></li>
             <li class="breadcrumb-item active">{{ $property->title }}</li>
         </ol>
     </nav>
