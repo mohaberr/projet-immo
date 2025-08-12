@@ -42,6 +42,15 @@ return [
     'no_properties_found' => 'No properties found',
     'try_modify_search' => 'Try modifying your search criteria.',
     
+    // Authentication
+    'test_accounts_available' => 'Test accounts available',
+    'click_to_copy_credentials' => 'Click on a credential to copy it automatically',
+    'quick_fill' => 'Quick fill',
+    'remember_me' => 'Remember me',
+    'sign_in' => 'Sign in',
+    'no_account_yet' => 'Don\'t have an account yet?',
+    'register_as' => 'Register as',
+    
     // Footer
     'footer_description' => 'Your trusted partner for all your real estate projects since 2025.',
     'services' => 'Services',

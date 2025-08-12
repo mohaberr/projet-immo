@@ -53,6 +53,15 @@ return [
     'no_properties_found' => 'Aucune propriété trouvée',
     'try_modify_search' => 'Essayez de modifier vos critères de recherche.',
     
+    // Authentication
+    'test_accounts_available' => 'Comptes de test disponibles',
+    'click_to_copy_credentials' => 'Cliquez sur un identifiant pour le copier automatiquement',
+    'quick_fill' => 'Remplissage rapide',
+    'remember_me' => 'Se souvenir de moi',
+    'sign_in' => 'Se connecter',
+    'no_account_yet' => 'Pas encore de compte ?',
+    'register_as' => 'S\'inscrire comme',
+    
     // Types d'utilisateurs
     'client_space' => 'Espace Client',
     'courtier_space' => 'Espace Courtier',

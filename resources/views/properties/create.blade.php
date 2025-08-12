@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Ajouter une propriété - ImmoPlus')
+@section('title', __('app.add_property') . ' - ImmoPlus')
 
 @section('content')
 <div class="container">
@@ -9,9 +9,9 @@
         <div class="col-12">
             <h1 class="h3 mb-0">
                 <i class="fas fa-plus-circle me-2"></i>
-                Ajouter une nouvelle propriété
+                {{ __('app.add_new_property') }}
             </h1>
-            <p class="text-muted">Créez une nouvelle annonce immobilière</p>
+            <p class="text-muted">{{ __('app.create_new_listing') }}</p>
         </div>
     </div>
 
@@ -25,7 +25,7 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-info-circle me-2"></i>
-                            Informations générales
+                            {{ __('app.general_information') }}
                         </h5>
                     </div>
                     <div class="card-body">

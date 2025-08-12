@@ -42,6 +42,15 @@ return [
     'no_properties_found' => 'Geen eigenschappen gevonden',
     'try_modify_search' => 'Probeer uw zoekcriteria aan te passen.',
     
+    // Authentication
+    'test_accounts_available' => 'Testaccounts beschikbaar',
+    'click_to_copy_credentials' => 'Klik op een inloggegevens om het automatisch te kopiëren',
+    'quick_fill' => 'Snel invullen',
+    'remember_me' => 'Onthoud mij',
+    'sign_in' => 'Inloggen',
+    'no_account_yet' => 'Nog geen account?',
+    'register_as' => 'Registreren als',
+    
     // Navigation
     'language' => 'Taal',
     'home' => 'Home',

@@ -42,6 +42,15 @@ return [
     'no_properties_found' => 'Keine Immobilien gefunden',
     'try_modify_search' => 'Versuchen Sie, Ihre Suchkriterien zu ändern.',
     
+    // Authentication
+    'test_accounts_available' => 'Testkonten verfügbar',
+    'click_to_copy_credentials' => 'Klicken Sie auf eine Anmeldedaten, um sie automatisch zu kopieren',
+    'quick_fill' => 'Schnell ausfüllen',
+    'remember_me' => 'Angemeldet bleiben',
+    'sign_in' => 'Anmelden',
+    'no_account_yet' => 'Noch kein Konto?',
+    'register_as' => 'Registrieren als',
+    
     // Navigation
     'language' => 'Sprache',
     'home' => 'Startseite',

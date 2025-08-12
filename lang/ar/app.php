@@ -42,6 +42,15 @@ return [
     'no_properties_found' => 'لم يتم العثور على عقارات',
     'try_modify_search' => 'حاول تعديل معايير البحث الخاصة بك.',
     
+    // Authentication
+    'test_accounts_available' => 'حسابات تجريبية متاحة',
+    'click_to_copy_credentials' => 'انقر على بيانات الاعتماد لنسخها تلقائياً',
+    'quick_fill' => 'التعبئة السريعة',
+    'remember_me' => 'تذكرني',
+    'sign_in' => 'تسجيل الدخول',
+    'no_account_yet' => 'ليس لديك حساب بعد؟',
+    'register_as' => 'التسجيل كـ',
+    
     // Navigation
     'language' => 'اللغة',
     'home' => 'الرئيسية',

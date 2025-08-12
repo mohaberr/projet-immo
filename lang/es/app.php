@@ -42,6 +42,15 @@ return [
     'no_properties_found' => 'No se encontraron propiedades',
     'try_modify_search' => 'Intenta modificar tus criterios de búsqueda.',
     
+    // Authentication
+    'test_accounts_available' => 'Cuentas de prueba disponibles',
+    'click_to_copy_credentials' => 'Haz clic en una credencial para copiarla automáticamente',
+    'quick_fill' => 'Relleno rápido',
+    'remember_me' => 'Recuérdame',
+    'sign_in' => 'Iniciar sesión',
+    'no_account_yet' => '¿Aún no tienes cuenta?',
+    'register_as' => 'Registrarse como',
+    
     // Navigation
     'language' => 'Idioma',
     'home' => 'Inicio',
