@@ -51,6 +51,21 @@ return [
     'no_account_yet' => 'ليس لديك حساب بعد؟',
     'register_as' => 'التسجيل كـ',
     
+    // Property management
+    'add_new_property' => 'إضافة عقار جديد',
+    'create_new_listing' => 'إنشاء إعلان عقاري جديد',
+    'general_information' => 'المعلومات العامة',
+    
+    // Dashboard
+    'search_property' => 'البحث عن عقار',
+    'find_perfect_property' => 'اعثر على العقار المثالي وفقاً لمعاييرك',
+    'start_search' => 'بدء البحث',
+    'find_favorite_properties' => 'اعثر على عقاراتك المفضلة',
+    'view_favorites' => 'عرض المفضلة',
+    'estimate_property_value' => 'قدر قيمة عقارك',
+    'request_estimation' => 'طلب تقدير',
+    'contact_experts' => 'اتصل بخبرائنا',
+    
     // Navigation
     'language' => 'اللغة',
     'home' => 'الرئيسية',

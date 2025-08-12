@@ -62,6 +62,21 @@ return [
     'no_account_yet' => 'Pas encore de compte ?',
     'register_as' => 'S\'inscrire comme',
     
+    // Property management
+    'add_new_property' => 'Ajouter une nouvelle propriété',
+    'create_new_listing' => 'Créez une nouvelle annonce immobilière',
+    'general_information' => 'Informations générales',
+    
+    // Dashboard
+    'search_property' => 'Rechercher un bien',
+    'find_perfect_property' => 'Trouvez le bien parfait selon vos critères',
+    'start_search' => 'Commencer la recherche',
+    'find_favorite_properties' => 'Retrouvez vos propriétés favorites',
+    'view_favorites' => 'Voir mes favoris',
+    'estimate_property_value' => 'Estimez la valeur de votre bien',
+    'request_estimation' => 'Demander une estimation',
+    'contact_experts' => 'Contactez nos experts',
+    
     // Types d'utilisateurs
     'client_space' => 'Espace Client',
     'courtier_space' => 'Espace Courtier',

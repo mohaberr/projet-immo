@@ -51,6 +51,21 @@ return [
     'no_account_yet' => 'Nog geen account?',
     'register_as' => 'Registreren als',
     
+    // Property management
+    'add_new_property' => 'Nieuwe Eigenschap Toevoegen',
+    'create_new_listing' => 'Maak een nieuwe vastgoedadvertentie',
+    'general_information' => 'Algemene Informatie',
+    
+    // Dashboard
+    'search_property' => 'Eigenschap Zoeken',
+    'find_perfect_property' => 'Vind de perfecte eigenschap volgens uw criteria',
+    'start_search' => 'Zoeken Starten',
+    'find_favorite_properties' => 'Vind uw favoriete eigenschappen',
+    'view_favorites' => 'Favorieten Bekijken',
+    'estimate_property_value' => 'Schat de waarde van uw eigenschap',
+    'request_estimation' => 'Schatting Aanvragen',
+    'contact_experts' => 'Neem contact op met onze experts',
+    
     // Navigation
     'language' => 'Taal',
     'home' => 'Home',

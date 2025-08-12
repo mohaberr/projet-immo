@@ -51,6 +51,21 @@ return [
     'no_account_yet' => 'Don\'t have an account yet?',
     'register_as' => 'Register as',
     
+    // Property management
+    'add_new_property' => 'Add New Property',
+    'create_new_listing' => 'Create a new real estate listing',
+    'general_information' => 'General Information',
+    
+    // Dashboard
+    'search_property' => 'Search Property',
+    'find_perfect_property' => 'Find the perfect property according to your criteria',
+    'start_search' => 'Start Search',
+    'find_favorite_properties' => 'Find your favorite properties',
+    'view_favorites' => 'View Favorites',
+    'estimate_property_value' => 'Estimate your property value',
+    'request_estimation' => 'Request Estimation',
+    'contact_experts' => 'Contact our experts',
+    
     // Footer
     'footer_description' => 'Your trusted partner for all your real estate projects since 2025.',
     'services' => 'Services',

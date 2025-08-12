@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Tableau de bord Client - ImmoPlus')
+@section('title', __('app.dashboard') . ' ' . __('app.client') . ' - ImmoPlus')
 
 @section('content')
 <div class="container">
@@ -11,18 +11,18 @@
                 <div>
                     <h1 class="h3 mb-0">
                         <i class="fas fa-user me-2"></i>
-                        Espace Client
+                        {{ __('app.client_space') }}
                     </h1>
-                    <p class="text-muted">Bienvenue {{ auth()->user()->name }}</p>
+                    <p class="text-muted">{{ __('app.welcome') }} {{ auth()->user()->name }}</p>
                 </div>
                 <div>
                     <a href="{{ route('properties.index') }}" class="btn btn-primary me-2">
-                        <i class="fas fa-search me-2"></i>Rechercher un bien
+                        <i class="fas fa-search me-2"></i>{{ __('app.search_property') }}
                     </a>
                     <form method="POST" action="{{ route('logout') }}" class="d-inline">
                         @csrf
                         <button type="submit" class="btn btn-outline-danger">
-                            <i class="fas fa-sign-out-alt me-2"></i>Déconnexion
+                            <i class="fas fa-sign-out-alt me-2"></i>{{ __('app.logout') }}
                         </button>
                     </form>
                 </div>
@@ -36,10 +36,10 @@
             <div class="card text-center">
                 <div class="card-body">
                     <i class="fas fa-search fa-3x text-primary mb-3"></i>
-                    <h5 class="card-title">Rechercher</h5>
-                    <p class="card-text">Trouvez le bien parfait selon vos critères</p>
+                    <h5 class="card-title">{{ __('app.search') }}</h5>
+                    <p class="card-text">{{ __('app.find_perfect_property') }}</p>
                     <a href="{{ route('properties.index') }}" class="btn btn-primary">
-                        Commencer la recherche
+                        {{ __('app.start_search') }}
                     </a>
                 </div>
             </div>
@@ -49,10 +49,10 @@
             <div class="card text-center">
                 <div class="card-body">
                     <i class="fas fa-star fa-3x text-warning mb-3"></i>
-                    <h5 class="card-title">Mes Favoris</h5>
-                    <p class="card-text">Retrouvez vos propriétés favorites</p>
+                    <h5 class="card-title">{{ __('app.my_favorites') }}</h5>
+                    <p class="card-text">{{ __('app.find_favorite_properties') }}</p>
                     <a href="#" class="btn btn-warning">
-                        Voir mes favoris
+                        {{ __('app.view_favorites') }}
                     </a>
                 </div>
             </div>
@@ -62,10 +62,10 @@
             <div class="card text-center">
                 <div class="card-body">
                     <i class="fas fa-calculator fa-3x text-success mb-3"></i>
-                    <h5 class="card-title">Estimation</h5>
-                    <p class="card-text">Estimez la valeur de votre bien</p>
+                    <h5 class="card-title">{{ __('app.estimation') }}</h5>
+                    <p class="card-text">{{ __('app.estimate_property_value') }}</p>
                     <a href="#" class="btn btn-success">
-                        Demander une estimation
+                        {{ __('app.request_estimation') }}
                     </a>
                 </div>
             </div>
@@ -75,8 +75,8 @@
             <div class="card text-center">
                 <div class="card-body">
                     <i class="fas fa-envelope fa-3x text-info mb-3"></i>
-                    <h5 class="card-title">Contact</h5>
-                    <p class="card-text">Contactez nos experts</p>
+                    <h5 class="card-title">{{ __('app.contact') }}</h5>
+                    <p class="card-text">{{ __('app.contact_experts') }}</p>
                     <a href="#" class="btn btn-info">
                         Nous contacter
                     </a>

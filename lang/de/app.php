@@ -51,6 +51,21 @@ return [
     'no_account_yet' => 'Noch kein Konto?',
     'register_as' => 'Registrieren als',
     
+    // Property management
+    'add_new_property' => 'Neue Immobilie Hinzufügen',
+    'create_new_listing' => 'Erstellen Sie eine neue Immobilienanzeige',
+    'general_information' => 'Allgemeine Informationen',
+    
+    // Dashboard
+    'search_property' => 'Immobilie Suchen',
+    'find_perfect_property' => 'Finden Sie die perfekte Immobilie nach Ihren Kriterien',
+    'start_search' => 'Suche Starten',
+    'find_favorite_properties' => 'Finden Sie Ihre Lieblingsimmobilien',
+    'view_favorites' => 'Favoriten Anzeigen',
+    'estimate_property_value' => 'Schätzen Sie den Wert Ihrer Immobilie',
+    'request_estimation' => 'Schätzung Anfordern',
+    'contact_experts' => 'Kontaktieren Sie unsere Experten',
+    
     // Navigation
     'language' => 'Sprache',
     'home' => 'Startseite',
