@@ -16,8 +16,11 @@
                     <p class="text-muted">{{ __('app.welcome') }} {{ auth()->user()->name }}</p>
                 </div>
                 <div>
-                    <a href="{{ route('properties.index') }}" class="btn btn-primary me-2">
-                        <i class="fas fa-search me-2"></i>{{ __('app.search_property') }}
+                    <a href="{{ route('client.search') }}" class="btn btn-primary me-2">
+                        <i class="fas fa-search me-2"></i>{{ __('app.search_properties') }}
+                    </a>
+                    <a href="{{ route('client.favorites') }}" class="btn btn-outline-primary me-2">
+                        <i class="fas fa-heart me-2"></i>{{ __('app.my_favorites') }}
                     </a>
                     <form method="POST" action="{{ route('logout') }}" class="d-inline">
                         @csrf
@@ -36,9 +39,9 @@
             <div class="card text-center">
                 <div class="card-body">
                     <i class="fas fa-search fa-3x text-primary mb-3"></i>
-                    <h5 class="card-title">{{ __('app.search') }}</h5>
+                    <h5 class="card-title">{{ __('app.search_properties') }}</h5>
                     <p class="card-text">{{ __('app.find_perfect_property') }}</p>
-                    <a href="{{ route('properties.index') }}" class="btn btn-primary">
+                    <a href="{{ route('client.search') }}" class="btn btn-primary">
                         {{ __('app.start_search') }}
                     </a>
                 </div>
@@ -48,11 +51,37 @@
         <div class="col-lg-3 col-md-6 mb-3">
             <div class="card text-center">
                 <div class="card-body">
-                    <i class="fas fa-star fa-3x text-warning mb-3"></i>
+                    <i class="fas fa-heart fa-3x text-danger mb-3"></i>
                     <h5 class="card-title">{{ __('app.my_favorites') }}</h5>
-                    <p class="card-text">{{ __('app.find_favorite_properties') }}</p>
-                    <a href="#" class="btn btn-warning">
+                    <p class="card-text">{{ __('app.manage_favorite_properties') }}</p>
+                    <a href="{{ route('client.favorites') }}" class="btn btn-outline-danger">
                         {{ __('app.view_favorites') }}
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-history fa-3x text-info mb-3"></i>
+                    <h5 class="card-title">{{ __('app.consultation_history') }}</h5>
+                    <p class="card-text">{{ __('app.view_consulted_properties') }}</p>
+                    <a href="{{ route('client.history') }}" class="btn btn-outline-info">
+                        {{ __('app.view_history') }}
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-lg-3 col-md-6 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <i class="fas fa-envelope fa-3x text-success mb-3"></i>
+                    <h5 class="card-title">{{ __('app.my_contacts') }}</h5>
+                    <p class="card-text">{{ __('app.manage_broker_contacts') }}</p>
+                    <a href="{{ route('client.contacts') }}" class="btn btn-outline-success">
+                        {{ __('app.view_contacts') }}
                     </a>
                 </div>
             </div>
@@ -64,21 +93,8 @@
                     <i class="fas fa-calculator fa-3x text-success mb-3"></i>
                     <h5 class="card-title">{{ __('app.estimation') }}</h5>
                     <p class="card-text">{{ __('app.estimate_property_value') }}</p>
-                    <a href="#" class="btn btn-success">
+                    <a href="{{ route('client.estimation.create') }}" class="btn btn-success">
                         {{ __('app.request_estimation') }}
-                    </a>
-                </div>
-            </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-6 mb-3">
-            <div class="card text-center">
-                <div class="card-body">
-                    <i class="fas fa-envelope fa-3x text-info mb-3"></i>
-                    <h5 class="card-title">{{ __('app.contact') }}</h5>
-                    <p class="card-text">{{ __('app.contact_experts') }}</p>
-                    <a href="#" class="btn btn-info">
-                        {{ __('app.contact_us') }}
                     </a>
                 </div>
             </div>
@@ -223,10 +239,10 @@
                     </div>
                     
                     <div class="d-grid gap-2">
-                        <a href="#" class="btn btn-outline-primary btn-sm">
+                        <a href="{{ route('client.profile') }}" class="btn btn-outline-primary btn-sm">
                             <i class="fas fa-edit me-2"></i>{{ __('app.edit_profile') }}
                         </a>
-                        <a href="#" class="btn btn-outline-secondary btn-sm">
+                        <a href="{{ route('client.profile') }}" class="btn btn-outline-secondary btn-sm">
                             <i class="fas fa-cog me-2"></i>{{ __('app.settings') }}
                         </a>
                         <form method="POST" action="{{ route('logout') }}" class="mt-2">

@@ -22,3 +22,9 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Custom ignores
+test_*.php
+debug_*.php
+*.backup
+database.sqlite

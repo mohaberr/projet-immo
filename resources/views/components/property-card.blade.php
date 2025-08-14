@@ -8,7 +8,7 @@
                      alt="{{ $property->title }}" 
                      style="height: 250px; object-fit: cover;">
             @else
-                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                <img src="{{ $property->main_image_url }}" 
                      class="card-img-top" 
                      alt="{{ $property->title }}" 
                      style="height: 250px; object-fit: cover;">
