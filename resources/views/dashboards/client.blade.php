@@ -78,7 +78,7 @@
                     <h5 class="card-title">{{ __('app.contact') }}</h5>
                     <p class="card-text">{{ __('app.contact_experts') }}</p>
                     <a href="#" class="btn btn-info">
-                        Nous contacter
+                        {{ __('app.contact_us') }}
                     </a>
                 </div>
             </div>
@@ -93,10 +93,10 @@
                 <div class="card-header d-flex justify-content-between align-items-center">
                     <h5 class="mb-0">
                         <i class="fas fa-heart me-2"></i>
-                        Propriétés Recommandées
+                        {{ __('app.recommended_properties') }}
                     </h5>
                     <a href="{{ route('properties.index') }}" class="btn btn-outline-primary btn-sm">
-                        Voir toutes
+                        {{ __('app.view_all') }}
                     </a>
                 </div>
                 <div class="card-body">
@@ -120,7 +120,7 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-lightbulb me-2"></i>
-                        Conseils Immobiliers
+                        {{ __('app.real_estate_tips') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -130,12 +130,12 @@
                                 <div class="card-body">
                                     <h6 class="card-title">
                                         <i class="fas fa-home me-2 text-primary"></i>
-                                        Comment bien choisir son logement ?
+                                        {{ __('app.how_to_choose_home') }}
                                     </h6>
                                     <p class="card-text small">
-                                        Les critères essentiels à prendre en compte lors de votre recherche.
+                                        {{ __('app.essential_criteria_search') }}
                                     </p>
-                                    <a href="#" class="btn btn-sm btn-outline-primary">Lire plus</a>
+                                    <a href="#" class="btn btn-sm btn-outline-primary">{{ __('app.read_more') }}</a>
                                 </div>
                             </div>
                         </div>
@@ -145,12 +145,12 @@
                                 <div class="card-body">
                                     <h6 class="card-title">
                                         <i class="fas fa-percentage me-2 text-success"></i>
-                                        Négocier le prix d'achat
+                                        {{ __('app.negotiate_purchase_price') }}
                                     </h6>
                                     <p class="card-text small">
-                                        Stratégies pour obtenir le meilleur prix lors de votre achat.
+                                        {{ __('app.strategies_best_price') }}
                                     </p>
-                                    <a href="#" class="btn btn-sm btn-outline-success">Lire plus</a>
+                                    <a href="#" class="btn btn-sm btn-outline-success">{{ __('app.read_more') }}</a>
                                 </div>
                             </div>
                         </div>
@@ -160,12 +160,12 @@
                                 <div class="card-body">
                                     <h6 class="card-title">
                                         <i class="fas fa-file-contract me-2 text-info"></i>
-                                        Les étapes d'un achat immobilier
+                                        {{ __('app.real_estate_purchase_steps') }}
                                     </h6>
                                     <p class="card-text small">
-                                        De la recherche à la signature, toutes les étapes détaillées.
+                                        {{ __('app.from_search_to_signature') }}
                                     </p>
-                                    <a href="#" class="btn btn-sm btn-outline-info">Lire plus</a>
+                                    <a href="#" class="btn btn-sm btn-outline-info">{{ __('app.read_more') }}</a>
                                 </div>
                             </div>
                         </div>
@@ -175,12 +175,12 @@
                                 <div class="card-body">
                                     <h6 class="card-title">
                                         <i class="fas fa-chart-line me-2 text-warning"></i>
-                                        Tendances du marché
+                                        {{ __('app.market_trends') }}
                                     </h6>
                                     <p class="card-text small">
-                                        Analyse des prix et évolutions du marché immobilier.
+                                        {{ __('app.price_analysis_market') }}
                                     </p>
-                                    <a href="#" class="btn btn-sm btn-outline-warning">Lire plus</a>
+                                    <a href="#" class="btn btn-sm btn-outline-warning">{{ __('app.read_more') }}</a>
                                 </div>
                             </div>
                         </div>
@@ -195,7 +195,7 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-user-circle me-2"></i>
-                        Mon Profil
+                        {{ __('app.my_profile') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -206,33 +206,33 @@
                     </div>
                     
                     <div class="mb-3">
-                        <strong>Email:</strong><br>
+                        <strong>{{ __('app.email') }}:</strong><br>
                         <small class="text-muted">{{ auth()->user()->email }}</small>
                     </div>
                     
                     @if(auth()->user()->phone)
                     <div class="mb-3">
-                        <strong>Téléphone:</strong><br>
+                        <strong>{{ __('app.phone') }}:</strong><br>
                         <small class="text-muted">{{ auth()->user()->phone }}</small>
                     </div>
                     @endif
                     
                     <div class="mb-3">
-                        <strong>Membre depuis:</strong><br>
+                        <strong>{{ __('app.member_since') }}:</strong><br>
                         <small class="text-muted">{{ auth()->user()->created_at->format('d/m/Y') }}</small>
                     </div>
                     
                     <div class="d-grid gap-2">
                         <a href="#" class="btn btn-outline-primary btn-sm">
-                            <i class="fas fa-edit me-2"></i>Modifier le profil
+                            <i class="fas fa-edit me-2"></i>{{ __('app.edit_profile') }}
                         </a>
                         <a href="#" class="btn btn-outline-secondary btn-sm">
-                            <i class="fas fa-cog me-2"></i>Paramètres
+                            <i class="fas fa-cog me-2"></i>{{ __('app.settings') }}
                         </a>
                         <form method="POST" action="{{ route('logout') }}" class="mt-2">
                             @csrf
                             <button type="submit" class="btn btn-outline-danger btn-sm w-100">
-                                <i class="fas fa-sign-out-alt me-2"></i>Se déconnecter
+                                <i class="fas fa-sign-out-alt me-2"></i>{{ __('app.logout') }}
                             </button>
                         </form>
                     </div>

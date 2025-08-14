@@ -45,7 +45,7 @@
                 <div class="bg-light rounded d-flex align-items-center justify-content-center" style="height: 400px;">
                     <div class="text-center text-muted">
                         <i class="fas fa-camera fa-3x mb-3"></i>
-                        <p>Aucune image disponible</p>
+                        <p>{{ __('app.no_images_available') }}</p>
                     </div>
                 </div>
             @endif
@@ -74,7 +74,7 @@
                             <div class="col-4 text-center">
                                 <div class="border rounded p-2">
                                     <i class="fas fa-bed text-primary d-block mb-1"></i>
-                                    <small>{{ $property->bedrooms }} ch.</small>
+                                    <small>{{ $property->bedrooms }} {{ __('app.bedrooms_short') }}</small>
                                 </div>
                             </div>
                         @endif
@@ -83,7 +83,7 @@
                             <div class="col-4 text-center">
                                 <div class="border rounded p-2">
                                     <i class="fas fa-bath text-primary d-block mb-1"></i>
-                                    <small>{{ $property->bathrooms }} sdb.</small>
+                                    <small>{{ $property->bathrooms }} {{ __('app.bathrooms_short') }}</small>
                                 </div>
                             </div>
                         @endif
@@ -107,7 +107,7 @@
 
                     <!-- Contact Agent -->
                     <div class="border-top pt-3">
-                        <h6 class="mb-2">Agent responsable</h6>
+                        <h6 class="mb-2">{{ __('app.responsible_agent') }}</h6>
                         <div class="d-flex align-items-center mb-2">
                             <div class="bg-primary rounded-circle d-flex align-items-center justify-content-center me-2" 
                                  style="width: 40px; height: 40px;">
@@ -115,7 +115,7 @@
                             </div>
                             <div>
                                 <div class="fw-bold">{{ $property->user->name }}</div>
-                                <small class="text-muted">Courtier</small>
+                                <small class="text-muted">{{ __('app.courtier') }}</small>
                             </div>
                         </div>
                         
@@ -126,7 +126,7 @@
                         @endif
                         
                         <button class="btn btn-primary btn-sm w-100" data-bs-toggle="modal" data-bs-target="#contactModal">
-                            <i class="fas fa-envelope me-2"></i>Contacter l'agent
+                            <i class="fas fa-envelope me-2"></i>{{ __('app.contact_agent') }}
                         </button>
                     </div>
                 </div>
@@ -140,14 +140,14 @@
             <div class="card">
                 <div class="card-header">
                     <h5 class="mb-0">
-                        <i class="fas fa-info-circle me-2"></i>Description
+                        <i class="fas fa-info-circle me-2"></i>{{ __('app.description') }}
                     </h5>
                 </div>
                 <div class="card-body">
                     @if($property->description)
                         <p>{{ $property->description }}</p>
                     @else
-                        <p class="text-muted">Aucune description disponible.</p>
+                        <p class="text-muted">{{ __('app.no_description_available') }}</p>
                     @endif
                 </div>
             </div>
@@ -156,7 +156,7 @@
             <div class="card mt-3">
                 <div class="card-header">
                     <h5 class="mb-0">
-                        <i class="fas fa-list me-2"></i>Caractéristiques
+                        <i class="fas fa-list me-2"></i>{{ __('app.characteristics') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -164,24 +164,24 @@
                         <div class="col-md-6">
                             <ul class="list-unstyled">
                                 <li class="mb-2">
-                                    <strong>Type :</strong> {{ ucfirst($property->type) }}
+                                    <strong>{{ __('app.type') }} :</strong> {{ ucfirst($property->type) }}
                                 </li>
                                 <li class="mb-2">
-                                    <strong>Transaction :</strong> {{ ucfirst($property->transaction_type) }}
+                                    <strong>{{ __('app.transaction') }} :</strong> {{ ucfirst($property->transaction_type) }}
                                 </li>
                                 @if($property->surface_area)
                                     <li class="mb-2">
-                                        <strong>Surface :</strong> {{ $property->surface_area }} m²
+                                        <strong>{{ __('app.surface') }} :</strong> {{ $property->surface_area }} m²
                                     </li>
                                 @endif
                                 @if($property->bedrooms)
                                     <li class="mb-2">
-                                        <strong>Chambres :</strong> {{ $property->bedrooms }}
+                                        <strong>{{ __('app.bedrooms') }} :</strong> {{ $property->bedrooms }}
                                     </li>
                                 @endif
                                 @if($property->bathrooms)
                                     <li class="mb-2">
-                                        <strong>Salles de bain :</strong> {{ $property->bathrooms }}
+                                        <strong>{{ __('app.bathrooms') }} :</strong> {{ $property->bathrooms }}
                                     </li>
                                 @endif
                             </ul>
@@ -190,23 +190,23 @@
                             <ul class="list-unstyled">
                                 @if($property->year_built)
                                     <li class="mb-2">
-                                        <strong>Année de construction :</strong> {{ $property->year_built }}
+                                        <strong>{{ __('app.year_built') }} :</strong> {{ $property->year_built }}
                                     </li>
                                 @endif
                                 @if($property->garage)
                                     <li class="mb-2">
-                                        <strong>Garage :</strong> 
-                                        <i class="fas fa-check text-success"></i> Oui
+                                        <strong>{{ __('app.garage') }} :</strong> 
+                                        <i class="fas fa-check text-success"></i> {{ __('app.yes') }}
                                     </li>
                                 @endif
                                 @if($property->garden)
                                     <li class="mb-2">
-                                        <strong>Jardin :</strong> 
-                                        <i class="fas fa-check text-success"></i> Oui
+                                        <strong>{{ __('app.garden') }} :</strong> 
+                                        <i class="fas fa-check text-success"></i> {{ __('app.yes') }}
                                     </li>
                                 @endif
                                 <li class="mb-2">
-                                    <strong>Statut :</strong> 
+                                    <strong>{{ __('app.status') }} :</strong> 
                                     <span class="badge bg-{{ $property->status === 'disponible' ? 'success' : ($property->status === 'vendu' ? 'secondary' : 'warning') }}">
                                         {{ ucfirst($property->status) }}
                                     </span>
@@ -221,7 +221,7 @@
             <div class="card mt-3">
                 <div class="card-header">
                     <h5 class="mb-0">
-                        <i class="fas fa-map-marked-alt me-2"></i>Localisation
+                        <i class="fas fa-map-marked-alt me-2"></i>{{ __('app.location') }}
                     </h5>
                 </div>
                 <div class="card-body">
@@ -242,12 +242,12 @@
             <div class="card">
                 <div class="card-header">
                     <h5 class="mb-0">
-                        <i class="fas fa-home me-2"></i>Propriétés similaires
+                        <i class="fas fa-home me-2"></i>{{ __('app.similar_properties') }}
                     </h5>
                 </div>
                 <div class="card-body">
                     <p class="text-muted text-center">
-                        Bientôt disponible
+                        {{ __('app.coming_soon') }}
                     </p>
                 </div>
             </div>
@@ -260,32 +260,32 @@
     <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
-                <h5 class="modal-title">Contacter l'agent</h5>
+                <h5 class="modal-title">{{ __('app.contact_agent') }}</h5>
                 <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
             </div>
             <div class="modal-body">
                 <form>
                     <div class="mb-3">
-                        <label class="form-label">Votre nom</label>
+                        <label class="form-label">{{ __('app.your_name') }}</label>
                         <input type="text" class="form-control" required>
                     </div>
                     <div class="mb-3">
-                        <label class="form-label">Votre email</label>
+                        <label class="form-label">{{ __('app.your_email') }}</label>
                         <input type="email" class="form-control" required>
                     </div>
                     <div class="mb-3">
-                        <label class="form-label">Votre téléphone</label>
+                        <label class="form-label">{{ __('app.your_phone') }}</label>
                         <input type="tel" class="form-control">
                     </div>
                     <div class="mb-3">
-                        <label class="form-label">Message</label>
-                        <textarea class="form-control" rows="4" placeholder="Je suis intéressé(e) par cette propriété..."></textarea>
+                        <label class="form-label">{{ __('app.message') }}</label>
+                        <textarea class="form-control" rows="4" placeholder="{{ __('app.interested_in_property') }}"></textarea>
                     </div>
                 </form>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Annuler</button>
-                <button type="button" class="btn btn-primary">Envoyer</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('app.cancel') }}</button>
+                <button type="button" class="btn btn-primary">{{ __('app.send') }}</button>
             </div>
         </div>
     </div>

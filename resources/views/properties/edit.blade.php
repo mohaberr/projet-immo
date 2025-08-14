@@ -79,12 +79,12 @@
                             </div>
                             
                             <div class="col-md-6">
-                                <label class="form-label">Statut</label>
+                                <label class="form-label">{{ __('app.status') }}</label>
                                 <select name="status" class="form-select @error('status') is-invalid @enderror">
-                                    <option value="draft" {{ old('status', $property->status) === 'draft' ? 'selected' : '' }}>Brouillon</option>
-                                    <option value="disponible" {{ old('status', $property->status) === 'disponible' ? 'selected' : '' }}>Disponible</option>
-                                    <option value="sous_offre" {{ old('status', $property->status) === 'sous_offre' ? 'selected' : '' }}>Sous offre</option>
-                                    <option value="vendu" {{ old('status', $property->status) === 'vendu' ? 'selected' : '' }}>Vendu/Loué</option>
+                                    <option value="draft" {{ old('status', $property->status) === 'draft' ? 'selected' : '' }}>{{ __('app.draft') }}</option>
+                                    <option value="disponible" {{ old('status', $property->status) === 'disponible' ? 'selected' : '' }}>{{ __('app.available') }}</option>
+                                    <option value="sous_offre" {{ old('status', $property->status) === 'sous_offre' ? 'selected' : '' }}>{{ __('app.under_offer') }}</option>
+                                    <option value="vendu" {{ old('status', $property->status) === 'vendu' ? 'selected' : '' }}>{{ __('app.sold_rented') }}</option>
                                 </select>
                                 @error('status')
                                     <div class="invalid-feedback">{{ $message }}</div>
@@ -92,7 +92,7 @@
                             </div>
                             
                             <div class="col-12">
-                                <label class="form-label">Description</label>
+                                <label class="form-label">{{ __('app.description') }}</label>
                                 <textarea name="description" class="form-control @error('description') is-invalid @enderror" 
                                           rows="4">{{ old('description', $property->description) }}</textarea>
                                 @error('description')
@@ -108,13 +108,13 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-map-marker-alt me-2"></i>
-                            Localisation
+                            {{ __('app.location') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-12">
-                                <label class="form-label">Adresse <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.address') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="address" class="form-control @error('address') is-invalid @enderror" 
                                        value="{{ old('address', $property->address) }}" required>
                                 @error('address')
@@ -123,7 +123,7 @@
                             </div>
                             
                             <div class="col-md-8">
-                                <label class="form-label">Ville <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.city') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="city" class="form-control @error('city') is-invalid @enderror" 
                                        value="{{ old('city', $property->city) }}" required>
                                 @error('city')
@@ -132,7 +132,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Code postal <span class="text-danger">*</span></label>
+                                <label class="form-label">{{ __('app.postal_code') }} <span class="text-danger">*</span></label>
                                 <input type="text" name="postal_code" class="form-control @error('postal_code') is-invalid @enderror" 
                                        value="{{ old('postal_code', $property->postal_code) }}" required>
                                 @error('postal_code')
@@ -148,13 +148,13 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-ruler-combined me-2"></i>
-                            Caractéristiques
+                            {{ __('app.characteristics') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <label class="form-label">Surface (m²)</label>
+                                <label class="form-label">{{ __('app.surface_area') }} (m²)</label>
                                 <input type="number" name="surface_area" class="form-control @error('surface_area') is-invalid @enderror" 
                                        value="{{ old('surface_area', $property->surface_area) }}" min="0">
                                 @error('surface_area')
@@ -163,7 +163,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Nombre de chambres</label>
+                                <label class="form-label">{{ __('app.number_of_bedrooms') }}</label>
                                 <input type="number" name="bedrooms" class="form-control @error('bedrooms') is-invalid @enderror" 
                                        value="{{ old('bedrooms', $property->bedrooms) }}" min="0">
                                 @error('bedrooms')
@@ -172,7 +172,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Nombre de salles de bain</label>
+                                <label class="form-label">{{ __('app.number_of_bathrooms') }}</label>
                                 <input type="number" name="bathrooms" class="form-control @error('bathrooms') is-invalid @enderror" 
                                        value="{{ old('bathrooms', $property->bathrooms) }}" min="0">
                                 @error('bathrooms')
@@ -181,7 +181,7 @@
                             </div>
                             
                             <div class="col-md-4">
-                                <label class="form-label">Année de construction</label>
+                                <label class="form-label">{{ __('app.year_built') }}</label>
                                 <input type="number" name="year_built" class="form-control @error('year_built') is-invalid @enderror" 
                                        value="{{ old('year_built', $property->year_built) }}" min="1800" max="{{ date('Y') }}">
                                 @error('year_built')
@@ -194,7 +194,7 @@
                                     <input type="checkbox" name="garage" value="1" class="form-check-input" 
                                            {{ old('garage', $property->garage) ? 'checked' : '' }}>
                                     <label class="form-check-label">
-                                        <i class="fas fa-car me-2"></i>Garage
+                                        <i class="fas fa-car me-2"></i>{{ __('app.garage') }}
                                     </label>
                                 </div>
                             </div>
@@ -204,7 +204,7 @@
                                     <input type="checkbox" name="garden" value="1" class="form-check-input" 
                                            {{ old('garden', $property->garden) ? 'checked' : '' }}>
                                     <label class="form-check-label">
-                                        <i class="fas fa-tree me-2"></i>Jardin
+                                        <i class="fas fa-tree me-2"></i>{{ __('app.garden') }}
                                     </label>
                                 </div>
                             </div>
@@ -218,7 +218,7 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-images me-2"></i>
-                            Images actuelles
+                            {{ __('app.current_images') }}
                         </h5>
                     </div>
                     <div class="card-body">
@@ -249,15 +249,15 @@
                     <div class="card-header">
                         <h5 class="mb-0">
                             <i class="fas fa-plus me-2"></i>
-                            Ajouter des images
+                            {{ __('app.add_images') }}
                         </h5>
                     </div>
                     <div class="card-body">
                         <div class="mb-3">
-                            <label class="form-label">Sélectionner des images</label>
+                            <label class="form-label">{{ __('app.select_images') }}</label>
                             <input type="file" name="images[]" class="form-control @error('images') is-invalid @enderror" 
                                    multiple accept="image/*">
-                            <div class="form-text">Vous pouvez sélectionner plusieurs images. Formats acceptés : JPG, PNG, GIF</div>
+                            <div class="form-text">{{ __('app.multiple_images_help') }}</div>
                             @error('images')
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
@@ -272,11 +272,11 @@
                     <div class="card-body">
                         <div class="d-flex justify-content-between">
                             <a href="{{ route('properties.show', $property) }}" class="btn btn-outline-secondary">
-                                <i class="fas fa-arrow-left me-2"></i>Retour
+                                <i class="fas fa-arrow-left me-2"></i>{{ __('app.back') }}
                             </a>
                             <div>
                                 <button type="submit" class="btn btn-primary">
-                                    <i class="fas fa-save me-2"></i>Sauvegarder les modifications
+                                    <i class="fas fa-save me-2"></i>{{ __('app.save_changes') }}
                                 </button>
                             </div>
                         </div>
@@ -291,7 +291,7 @@
                 <div class="card-header">
                     <h5 class="mb-0">
                         <i class="fas fa-cog me-2"></i>
-                        Actions rapides
+                        {{ __('app.quick_actions') }}
                     </h5>
                 </div>
                 <div class="card-body">

@@ -74,17 +74,17 @@
 
                         <!-- Rôle -->
                         <div class="mb-3">
-                            <label for="role" class="form-label">Type de compte</label>
+                            <label for="role" class="form-label">{{ __('app.account_type') }}</label>
                             <select class="form-select @error('role') is-invalid @enderror" 
                                     id="role" 
                                     name="role" 
                                     required>
-                                <option value="">Choisir un type de compte</option>
+                                <option value="">{{ __('app.choose_account_type') }}</option>
                                 <option value="client" {{ old('role', $role) === 'client' ? 'selected' : '' }}>
-                                    Client - Chercher un bien
+                                    {{ __('app.client') }} - {{ __('app.search_property') }}
                                 </option>
                                 <option value="courtier" {{ old('role', $role) === 'courtier' ? 'selected' : '' }}>
-                                    Courtier - Publier des biens
+                                    {{ __('app.broker') }} - {{ __('app.publish_properties') }}
                                 </option>
                             </select>
                             @error('role')
@@ -94,7 +94,7 @@
 
                         <!-- Numéro de licence (pour courtiers) -->
                         <div class="mb-3" id="license_number_group" style="display: none;">
-                            <label for="license_number" class="form-label">Numéro de licence professionnelle</label>
+                            <label for="license_number" class="form-label">{{ __('app.professional_license_number') }}</label>
                             <input type="text" 
                                    class="form-control @error('license_number') is-invalid @enderror" 
                                    id="license_number" 
@@ -103,12 +103,12 @@
                             @error('license_number')
                                 <div class="invalid-feedback">{{ $message }}</div>
                             @enderror
-                            <div class="form-text">Requis pour les courtiers immobiliers</div>
+                            <div class="form-text">{{ __('app.required_for_brokers') }}</div>
                         </div>
 
                         <!-- Mot de passe -->
                         <div class="mb-3">
-                            <label for="password" class="form-label">Mot de passe</label>
+                            <label for="password" class="form-label">{{ __('app.password') }}</label>
                             <input type="password" 
                                    class="form-control @error('password') is-invalid @enderror" 
                                    id="password" 
@@ -121,7 +121,7 @@
 
                         <!-- Confirmation du mot de passe -->
                         <div class="mb-3">
-                            <label for="password_confirmation" class="form-label">Confirmer le mot de passe</label>
+                            <label for="password_confirmation" class="form-label">{{ __('app.confirm_password') }}</label>
                             <input type="password" 
                                    class="form-control" 
                                    id="password_confirmation" 
@@ -132,7 +132,7 @@
                         <!-- Bouton d'inscription -->
                         <div class="d-grid">
                             <button type="submit" class="btn btn-primary btn-lg">
-                                <i class="fas fa-user-plus me-2"></i>S'inscrire
+                                <i class="fas fa-user-plus me-2"></i>{{ __('app.register') }}
                             </button>
                         </div>
                     </form>
@@ -141,14 +141,14 @@
 
                     <!-- Lien vers connexion -->
                     <div class="text-center">
-                        <p class="mb-2">Déjà un compte ?</p>
+                        <p class="mb-2">{{ __('app.already_have_account') }}</p>
                         @if($role)
                             <a href="{{ route('login', $role) }}" class="btn btn-link">
-                                Se connecter
+                                {{ __('app.login') }}
                             </a>
                         @else
                             <a href="{{ route('login') }}" class="btn btn-link">
-                                Se connecter
+                                {{ __('app.login') }}
                             </a>
                         @endif
                     </div>
