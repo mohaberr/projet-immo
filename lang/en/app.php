@@ -1,22 +1,19 @@
 <?php
 
 return [
-    // Home page
-    'site_title' => 'ImmoPlus - Find your dream home',
-    'find_dream_home' => 'Find Your Dream Home',
-    'properties_available' => 'More than :count properties available with our certified brokers',
-    'property_type' => 'Property type',
-    'transaction' => 'Transaction',
-    
-    // Registration/Authentication
-    'password' => 'Password',
-    'confirm_password' => 'Confirm Password',
-    'already_have_account' => 'Already have an account?',
-
-    // Login
+    // Navigation
+    'language' => 'Language',
+    'home' => 'Home',
+    'properties' => 'Properties',
+    'about' => 'About',
+    'contact' => 'Contact',
     'login' => 'Login',
+    'register' => 'Register',
+    'logout' => 'Logout',
+
+    // Authentication/Login
     'test_accounts_available' => 'Test accounts available',
-    'click_to_copy_credentials' => 'Click to fill automatically',
+    'click_to_copy_credentials' => 'Click to auto-fill',
     'quick_fill' => 'Quick fill',
     'remember_me' => 'Remember me',
     'sign_in' => 'Sign in',
@@ -26,10 +23,10 @@ return [
     'no_account_yet' => 'No account yet?',
     'register_as' => 'Register as',
 
-    // Property page (show)
+    // Page propriété (show)
     'no_images_available' => 'No images available',
-    'bedrooms_short' => 'bed.',
-    'bathrooms_short' => 'bath.',
+    'bedrooms_short' => 'br.',
+    'bathrooms_short' => 'ba.',
     'responsible_agent' => 'Responsible agent',
     'contact_agent' => 'Contact agent',
     'description' => 'Description',
@@ -49,7 +46,7 @@ return [
     'cancel' => 'Cancel',
     'send' => 'Send',
 
-    // Client dashboard
+    // Dashboard client
     'contact_us' => 'Contact us',
     'recommended_properties' => 'Recommended Properties',
     'view_all' => 'View all',
@@ -57,10 +54,10 @@ return [
     'how_to_choose_home' => 'How to choose your home?',
     'essential_criteria_search' => 'Essential criteria to consider during your search.',
     'read_more' => 'Read more',
-    'negotiate_purchase_price' => 'Negotiate purchase price',
-    'strategies_best_price' => 'Strategies to get the best price during your purchase.',
+    'negotiate_purchase_price' => 'Negotiate the purchase price',
+    'strategies_best_price' => 'Strategies to get the best price for your purchase.',
     'real_estate_purchase_steps' => 'Real estate purchase steps',
-    'from_search_to_signature' => 'From search to signature, all steps detailed.',
+    'from_search_to_signature' => 'From search to signature, all detailed steps.',
     'market_trends' => 'Market trends',
     'price_analysis_market' => 'Price analysis and real estate market trends.',
     'my_profile' => 'My Profile',
@@ -68,10 +65,19 @@ return [
     'member_since' => 'Member since',
     'edit_profile' => 'Edit profile',
     'settings' => 'Settings',
-];ransaction',
+
+    // Dashboard
+    'dashboard' => 'Dashboard',
+    
+    // Home page
+    'site_title' => 'ImmoPlus - Find your dream home',
+    'find_dream_home' => 'Find Your Dream Home',
+    'properties_available' => 'More than :count properties available with our certified brokers',
+    'property_type' => 'Property type',
+    'transaction' => 'Transaction',
     'modern_house' => 'Modern house',
-    'properties_available_count' => 'Available Properties',
-    'sales_completed' => 'Completed Sales',
+    'properties_available_count' => 'Properties Available',
+    'sales_completed' => 'Sales Completed',
     'active_rentals' => 'Active Rentals',
     'featured_properties' => 'Featured Properties',
     'featured_properties_desc' => 'Discover our selection of exceptional properties',
@@ -81,184 +87,53 @@ return [
     'our_services' => 'Our Services',
     'our_services_desc' => 'Complete support for your real estate projects',
     'real_estate_sale' => 'Real Estate Sale',
-        'real_estate_sale_desc' => 'Complete expertise for selling your property with free valuation',
-    'rental_management_desc' => 'Complete rental management and search for qualified tenants',
-    'estimation_desc' => 'Professional and free evaluation of your property',
-    'advice_desc' => 'Personalized support for all your real estate projects',
-    'ready_to_start' => 'Ready to Start?',
-    'join_satisfied_clients' => 'Join thousands of satisfied customers and find your ideal property',
-    'browse_properties' => 'Browse Properties',
-    'become_broker' => 'Become Broker',
-    
-    // Properties page
-    'all_properties' => 'All Properties',
-    'properties_found' => 'properties found',
-    'search_filters' => 'Search Filters',
-    'all_types' => 'All Types',
-    'all_transactions' => 'All',
-    'min_price' => 'Min Price',
-    'max_price' => 'Max Price',
-    'min_bedrooms' => 'Min Bedrooms',
-    'all_bedrooms' => 'All',
-    'reset' => 'Reset',
-    'no_properties_found' => 'No properties found',
-    'try_modify_search' => 'Try modifying your search criteria.',
-    
-    // Authentication
-    'test_accounts_available' => 'Test accounts available',
-    'click_to_copy_credentials' => 'Click on a credential to copy it automatically',
-    'quick_fill' => 'Quick fill',
-    'remember_me' => 'Remember me',
-    'sign_in' => 'Sign in',
-    'no_account_yet' => 'Don\'t have an account yet?',
-    'register_as' => 'Register as',
-    
-    // Property management
-    'add_new_property' => 'Add New Property',
-    'create_new_listing' => 'Create a new real estate listing',
-    'general_information' => 'General Information',
-    
-    // Dashboard
-    'search_property' => 'Search Property',
-    'find_perfect_property' => 'Find the perfect property according to your criteria',
-    'start_search' => 'Start Search',
-    'find_favorite_properties' => 'Find your favorite properties',
-    'view_favorites' => 'View Favorites',
-    'estimate_property_value' => 'Estimate your property value',
-    'request_estimation' => 'Request Estimation',
-    'contact_experts' => 'Contact our experts',
-    
-    // Footer
-    'footer_description' => 'Your trusted partner for all your real estate projects since 2025.',
-    'services' => 'Services',
-    'sale' => 'Sale',
-    'rental' => 'Rental',
-    'advice' => 'Advice',
-    'spaces' => 'Spaces',
-    'all_rights_reserved' => 'All rights reserved.',
-    'privacy' => 'Privacy',
-    'terms' => 'Terms',
-    'hours' => 'Mon-Fri: 9am-6pm',
-    'rental_management_desc' => 'Complete rental management and search for qualified tenants',
+    'real_estate_sale_desc' => 'Complete expertise for selling your property with free estimate',
+    'rental_management_desc' => 'Complete rental management and qualified tenant search',
     'estimation_desc' => 'Professional and free evaluation of your property',
     'advice_desc' => 'Personalized support for all your real estate projects',
     'ready_to_start' => 'Ready to Start?',
     'join_satisfied_clients' => 'Join thousands of satisfied clients and find your ideal property',
     'browse_properties' => 'Browse Properties',
-    'become_broker' => 'Become a Broker',    
-    // Navigation
-    'language' => 'Language',
-    'home' => 'Home',
-    'properties' => 'Properties',
-    'about' => 'About',
-    'contact' => 'Contact',
-    'login' => 'Login',
-    'register' => 'Register',
-    'logout' => 'Logout',
-    'dashboard' => 'Dashboard',
+    'become_broker' => 'Become a Broker',
     
-    // User types
-    'client_space' => 'Client Area',
-    'courtier_space' => 'Broker Area',
-    'admin_space' => 'Admin Area',
-    'client' => 'Client',
-    'courtier' => 'Broker',
-    'admin' => 'Administrator',
+    // Properties page
+    'all_properties' => 'Toutes les Propriétés',
+    'properties_found' => 'propriétés trouvées',
+    'search_filters' => 'Filtres de recherche',
+    'all_types' => 'Tous types',
+    'all_transactions' => 'Toutes',
+    'min_price' => 'Prix min',
+    'max_price' => 'Prix max',
+    'min_bedrooms' => 'Chambres min',
+    'all_bedrooms' => 'Toutes',
+    'reset' => 'Réinitialiser',
+    'no_properties_found' => 'Aucune propriété trouvée',
+    'try_modify_search' => 'Essayez de modifier vos critères de recherche.',
     
-    // Pages
-    'welcome' => 'Welcome',
-    'search' => 'Search',
-    'my_favorites' => 'My Favorites',
-    'estimation' => 'Estimation',
-    'contact_us' => 'Contact Us',
-    'profile' => 'My Profile',
-    'settings' => 'Settings',
-    'add_property' => 'Add Property',
+    // Property management
+    'add_new_property' => 'Add new property',
+    'create_new_listing' => 'Create a new real estate listing',
+    'general_information' => 'General information',
     
-    // Properties
-    'property_types' => [
-        'appartement' => 'Apartment',
-        'maison' => 'House',
-        'terrain' => 'Land',
-        'commercial' => 'Commercial'
-    ],
-    
-    'transaction_types' => [
-        'vente' => 'Sale',
-        'location' => 'Rental'
-    ],
-    
-    'status' => [
-        'disponible' => 'Available',
-        'sous_offre' => 'Under Offer',
-        'vendu' => 'Sold',
-        'loue' => 'Rented',
-        'draft' => 'Draft'
-    ],
-    
-    // Forms
-    'name' => 'Name',
-    'email' => 'Email',
-    'password' => 'Password',
-    'phone' => 'Phone',
-    'address' => 'Address',
-    'city' => 'City',
-    'postal_code' => 'Postal Code',
-    'price' => 'Price',
-    'surface_area' => 'Surface Area',
-    'bedrooms' => 'Bedrooms',
-    'bathrooms' => 'Bathrooms',
-    'garage' => 'Garage',
-    'garden' => 'Garden',
-    'description' => 'Description',
-    'title' => 'Title',
-    
-    // Actions
-    'save' => 'Save',
-    'cancel' => 'Cancel',
-    'delete' => 'Delete',
-    'edit' => 'Edit',
-    'view' => 'View',
-    'add' => 'Add',
-    'create' => 'Create',
-    'update' => 'Update',
-    'submit' => 'Submit',
-    'back' => 'Back',
-    
-    // Footer
-    'footer_description' => 'Your trusted partner for all your real estate projects since 2025.',
-    'services' => 'Services',
-    'sale' => 'Sale',
-    'rental' => 'Rental',
-    'advice' => 'Advice',
-    'spaces' => 'Spaces',
-    'all_rights_reserved' => 'All rights reserved.',
-    'privacy' => 'Privacy',
-    'terms' => 'Terms',
-    'hours' => 'Mon-Fri: 9am-6pm',
-    
-    // Messages
-    'welcome_message' => 'Welcome to ImmoPlus',
-    'no_properties' => 'No properties found',
-    'contact_agent' => 'Contact Agent',
-    'similar_properties' => 'Similar Properties',
-    'member_since' => 'Member since',
-    
-    // Navigation
-    'prev' => 'Previous',
-    'next' => 'Next',
-    'page' => 'Page',
-    'of' => 'of',
+    // Dashboard
+    'search_property' => 'Search property',
+    'find_perfect_property' => 'Find the perfect property according to your criteria',
+    'start_search' => 'Start search',
+    'find_favorite_properties' => 'Find your favorite properties',
+    'view_favorites' => 'View my favorites',
+    'estimate_property_value' => 'Estimate your property value',
+    'request_estimation' => 'Request estimate',
 
-    // Property creation
+    // Création de propriété
     'listing_title' => 'Listing title',
+    'property_type' => 'Property type',
     'select_type' => 'Select a type',
     'apartment' => 'Apartment',
     'house' => 'House',
     'land' => 'Land',
     'commercial' => 'Commercial',
     'transaction_type' => 'Transaction type',
-    'select_transaction_type' => 'Select transaction type',
+    'select_transaction_type' => 'Select type',
     'description' => 'Description',
     'location' => 'Location',
     'address' => 'Address',
@@ -279,17 +154,17 @@ return [
     'publish' => 'Publish',
     'tips' => 'Tips',
     'catchy_title' => 'Catchy title',
-    'catchy_title_help' => 'Write a descriptive title that catches attention.',
+    'catchy_title_help' => 'Write a descriptive title that attracts attention.',
     'detailed_description' => 'Detailed description',
-    'detailed_description_help' => 'Describe the property highlights, environment, amenities...',
+    'detailed_description_help' => 'Describe the property\'s highlights, environment, amenities...',
     'quality_photos' => 'Quality photos',
-    'quality_photos_help' => 'Add multiple photos from different angles to make people want to visit.',
+    'quality_photos_help' => 'Add multiple photos from different angles to encourage visits.',
     'attractive_price' => 'Attractive price',
     'attractive_price_help' => 'Set a price consistent with the local market.',
     'need_help' => 'Need help?',
     'contact_support_team' => 'Contact our support team',
 
-    // Broker dashboard
+    // Dashboard courtier
     'courtier_dashboard' => 'Broker Dashboard',
     'welcome' => 'Welcome',
     'total' => 'Total',
@@ -309,10 +184,91 @@ return [
     'no_properties_yet' => 'You haven\'t added any properties yet.',
     'add_first_property' => 'Add my first property',
 
-    // Admin dashboard
+    // Dashboard admin
     'admin_dashboard' => 'Administrator Dashboard',
     'platform_overview' => 'Platform overview',
     'users' => 'Users',
+
+    // Types d'utilisateurs
+    'client_space' => 'Client Space',
+    'courtier_space' => 'Broker Space',
+    'admin_space' => 'Admin Space',
+    'client' => 'Client',
+    'courtier' => 'Broker',
+    'admin' => 'Administrator',
+    
+    // Pages
+    'welcome' => 'Welcome',
+    'search' => 'Search',
+    'my_favorites' => 'My Favorites',
+    'estimation' => 'Estimation',
+    'contact_us' => 'Contact us',
+    'profile' => 'My Profile',
+    'settings' => 'Settings',
+    'add_property' => 'Add property',
+    
+    // Propriétés
+    'property_types' => [
+        'appartement' => 'Apartment',
+        'maison' => 'House',
+        'terrain' => 'Land',
+        'commercial' => 'Commercial'
+    ],
+    
+    'transaction_types' => [
+        'vente' => 'Sale',
+        'location' => 'Rental'
+    ],
+    
+    'property_status' => [
+        'disponible' => 'Available',
+        'sous_offre' => 'Under offer',
+        'vendu' => 'Sold',
+        'loue' => 'Rented',
+        'draft' => 'Draft'
+    ],
+    
+    // Formulaires
+    'name' => 'Name',
+    'email' => 'Email',
+    'password' => 'Password',
+    'phone' => 'Phone',
+    'address' => 'Address',
+    'city' => 'City',
+    'postal_code' => 'Postal code',
+    'price' => 'Price',
+    'surface_area' => 'Surface area',
+    'bedrooms' => 'Bedrooms',
+    'bathrooms' => 'Bathrooms',
+    'garage' => 'Garage',
+    'garden' => 'Garden',
+    'description' => 'Description',
+    'title' => 'Title',
+    
+    // Actions
+    'save' => 'Save',
+    'cancel' => 'Cancel',
+    'delete' => 'Delete',
+    'edit' => 'Edit',
+    'view' => 'View',
+    'add' => 'Add',
+    'create' => 'Create',
+    'update' => 'Update',
+    'submit' => 'Submit',
+    'back' => 'Back',
+    
+    // Messages
+    'welcome_message' => 'Welcome to ImmoPlus',
+    'no_properties' => 'No properties found',
+    'contact_agent' => 'Contact agent',
+    'similar_properties' => 'Similar properties',
+    'member_since' => 'Member since',
+    
+    // Navigation
+    'prev' => 'Previous',
+    'next' => 'Next',
+    'page' => 'Page',
+    'of' => 'of',
 
     // Welcome page
     'lets_get_started' => 'Let\'s get started',
@@ -357,12 +313,24 @@ return [
 
     // Register additional
     'account_type' => 'Account type',
-    'choose_account_type' => 'Choose an account type',
-    'search_property' => 'Search for property',
+    'choose_account_type' => 'Choose account type',
+    'search_property' => 'Search property',
     'publish_properties' => 'Publish properties',
     'professional_license_number' => 'Professional license number',
     'required_for_brokers' => 'Required for real estate brokers',
     'password' => 'Password',
     'confirm_password' => 'Confirm password',
     'already_have_account' => 'Already have an account?',
+
+    // Layout/Footer
+    'footer_description' => 'Your trusted partner for all your real estate projects since 2025.',
+    'services' => 'Services',
+    'sale' => 'Sale',
+    'rental' => 'Rental',
+    'advice' => 'Advice',
+    'spaces' => 'Spaces',
+    'hours' => 'Mon-Fri: 9am-6pm',
+    'all_rights_reserved' => 'All rights reserved.',
+    'privacy' => 'Privacy',
+    'terms' => 'Terms',
 ];

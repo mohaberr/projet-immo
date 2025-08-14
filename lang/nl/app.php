@@ -120,7 +120,7 @@ return [
         'location' => 'Verhuur'
     ],
     
-    'status' => [
+    'property_status' => [
         'disponible' => 'Beschikbaar',
         'sous_offre' => 'Onder bod',
         'vendu' => 'Verkocht',
@@ -341,4 +341,17 @@ return [
     'member_since' => 'Lid sinds',
     'edit_profile' => 'Profiel bewerken',
     'settings' => 'Instellingen',
+
+    // Layout/Footer
+    'language' => 'Taal',
+    'footer_description' => 'Uw vertrouwde partner voor al uw vastgoedprojecten sinds 2025.',
+    'services' => 'Diensten',
+    'sale' => 'Verkoop',
+    'rental' => 'Verhuur',
+    'advice' => 'Advies',
+    'spaces' => 'Ruimtes',
+    'hours' => 'Ma-Vr: 9u-18u',
+    'all_rights_reserved' => 'Alle rechten voorbehouden.',
+    'privacy' => 'Privacy',
+    'terms' => 'Voorwaarden',
 ];

@@ -10,12 +10,8 @@ return [
     'login' => 'Connexion',
     'register' => 'S\'inscrire',
     'logout' => 'Déconnexion',
-       'password' => 'Mot de passe',
-    'confirm_password' => 'Confirmer le mot de passe',
-    'already_have_account' => 'Vous avez déjà un compte ?',
 
-    // Connexion
-    'login' => 'Connexion',
+    // Authentication/Login
     'test_accounts_available' => 'Comptes de test disponibles',
     'click_to_copy_credentials' => 'Cliquez pour remplir automatiquement',
     'quick_fill' => 'Remplissage rapide',
@@ -114,15 +110,6 @@ return [
     'no_properties_found' => 'Aucune propriété trouvée',
     'try_modify_search' => 'Essayez de modifier vos critères de recherche.',
     
-    // Authentication
-    'test_accounts_available' => 'Comptes de test disponibles',
-    'click_to_copy_credentials' => 'Cliquez sur un identifiant pour le copier automatiquement',
-    'quick_fill' => 'Remplissage rapide',
-    'remember_me' => 'Se souvenir de moi',
-    'sign_in' => 'Se connecter',
-    'no_account_yet' => 'Pas encore de compte ?',
-    'register_as' => 'S\'inscrire comme',
-    
     // Property management
     'add_new_property' => 'Ajouter une nouvelle propriété',
     'create_new_listing' => 'Créez une nouvelle annonce immobilière',
@@ -136,7 +123,8 @@ return [
     'view_favorites' => 'Voir mes favoris',
     'estimate_property_value' => 'Estimez la valeur de votre bien',
     'request_estimation' => 'Demander une estimation',
-        // Création de propriété
+
+    // Création de propriété
     'listing_title' => 'Titre de l\'annonce',
     'property_type' => 'Type de bien',
     'select_type' => 'Sélectionnez un type',
@@ -232,7 +220,7 @@ return [
         'location' => 'Location'
     ],
     
-    'status' => [
+    'property_status' => [
         'disponible' => 'Disponible',
         'sous_offre' => 'Sous offre',
         'vendu' => 'Vendu',
@@ -268,18 +256,6 @@ return [
     'update' => 'Mettre à jour',
     'submit' => 'Envoyer',
     'back' => 'Retour',
-    
-    // Footer
-    'footer_description' => 'Votre partenaire de confiance pour tous vos projets immobiliers depuis 2025.',
-    'services' => 'Services',
-    'sale' => 'Vente',
-    'rental' => 'Location',
-    'advice' => 'Conseil',
-    'spaces' => 'Espaces',
-    'all_rights_reserved' => 'Tous droits réservés.',
-    'privacy' => 'Confidentialité',
-    'terms' => 'Conditions',
-    'hours' => 'Lun-Ven: 9h-18h',
     
     // Messages
     'welcome_message' => 'Bienvenue sur ImmoPlus',
@@ -345,4 +321,16 @@ return [
     'password' => 'Mot de passe',
     'confirm_password' => 'Confirmer le mot de passe',
     'already_have_account' => 'Déjà un compte ?',
+
+    // Layout/Footer
+    'footer_description' => 'Votre partenaire de confiance pour tous vos projets immobiliers depuis 2025.',
+    'services' => 'Services',
+    'sale' => 'Vente',
+    'rental' => 'Location',
+    'advice' => 'Conseil',
+    'spaces' => 'Espaces',
+    'hours' => 'Lun-Ven: 9h-18h',
+    'all_rights_reserved' => 'Tous droits réservés.',
+    'privacy' => 'Confidentialité',
+    'terms' => 'Conditions',
 ];

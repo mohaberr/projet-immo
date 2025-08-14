@@ -107,7 +107,7 @@ return [
         'location' => 'Miete'
     ],
     
-    'status' => [
+    'property_status' => [
         'disponible' => 'Verfügbar',
         'sous_offre' => 'Unter Angebot',
         'vendu' => 'Verkauft',
@@ -328,4 +328,17 @@ return [
     'member_since' => 'Mitglied seit',
     'edit_profile' => 'Profil bearbeiten',
     'settings' => 'Einstellungen',
+
+    // Layout/Footer
+    'language' => 'Sprache',
+    'footer_description' => 'Ihr vertrauensvoller Partner für alle Ihre Immobilienprojekte seit 2025.',
+    'services' => 'Dienstleistungen',
+    'sale' => 'Verkauf',
+    'rental' => 'Vermietung',
+    'advice' => 'Beratung',
+    'spaces' => 'Bereiche',
+    'hours' => 'Mo-Fr: 9-18 Uhr',
+    'all_rights_reserved' => 'Alle Rechte vorbehalten.',
+    'privacy' => 'Datenschutz',
+    'terms' => 'Bedingungen',
 ];

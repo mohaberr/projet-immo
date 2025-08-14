@@ -15,10 +15,16 @@
                     </h1>
                     <p class="text-muted">{{ __('app.platform_overview') }}</p>
                 </div>
-                <div>
+                <div class="d-flex gap-2">
                     <a href="{{ route('properties.create') }}" class="btn btn-primary">
                         <i class="fas fa-plus me-2"></i>{{ __('app.add_property') }}
                     </a>
+                    <form method="POST" action="{{ route('logout') }}" class="d-inline">
+                        @csrf
+                        <button type="submit" class="btn btn-outline-danger" title="{{ __('app.logout') }}">
+                            <i class="fas fa-sign-out-alt me-2"></i>{{ __('app.logout') }}
+                        </button>
+                    </form>
                 </div>
             </div>
         </div>

@@ -273,6 +273,12 @@
             animation: fadeInUp 0.6s ease-out;
         }
 
+        /* Espacement du contenu principal */
+        .main-content {
+            margin-top: 150px; /* top-bar (56px) + navbar (~94px) */
+            min-height: calc(100vh - 200px);
+        }
+
         /* Responsive amélioré */
         @media (max-width: 768px) {
             .top-bar {
@@ -297,7 +303,7 @@
                 font-size: 1.25rem;
             }
             
-            main {
+            main, .main-content {
                 margin-top: 20px !important; /* Normal sur mobile */
             }
         }
@@ -454,7 +460,7 @@
     </nav>
 
     <!-- Contenu principal -->
-    <main style="margin-top: 20px;" class="fade-in-up">
+    <main class="main-content fade-in-up">>
         <div class="container">
             @if(session('success'))
                 <div class="alert alert-success alert-dismissible fade show" role="alert">

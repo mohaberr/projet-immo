@@ -107,7 +107,7 @@ return [
         'location' => 'Alquiler'
     ],
     
-    'status' => [
+    'property_status' => [
         'disponible' => 'Disponible',
         'sous_offre' => 'Bajo Oferta',
         'vendu' => 'Vendido',
@@ -328,4 +328,17 @@ return [
     'member_since' => 'Miembro desde',
     'edit_profile' => 'Editar perfil',
     'settings' => 'Configuración',
+
+    // Layout/Footer
+    'language' => 'Idioma',
+    'footer_description' => 'Tu socio de confianza para todos tus proyectos inmobiliarios desde 2025.',
+    'services' => 'Servicios',
+    'sale' => 'Venta',
+    'rental' => 'Alquiler',
+    'advice' => 'Asesoramiento',
+    'spaces' => 'Espacios',
+    'hours' => 'Lun-Vie: 9h-18h',
+    'all_rights_reserved' => 'Todos los derechos reservados.',
+    'privacy' => 'Privacidad',
+    'terms' => 'Términos',
 ];
